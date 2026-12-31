@@ -65,7 +65,7 @@ function Poster() {
           <div className="wrap flex flex-col gap-x-10 gap-y-5 py-6 md:flex-row md:items-end md:justify-between md:py-[1.6vw]">
             <div>
               <h1 className="shout text-[3.1rem] md:text-[clamp(2.2rem,4.6vw,4.4rem)]">You’re billed for 480. They packed 420.</h1>
-              <p className="mt-2 text-lg font-medium md:text-[max(1rem,1.55vw)]">Order K&amp;P 2210, shelled egusi, Lagos. The gap is worth US$3,120.</p>
+              <p className="mt-2 text-lg font-medium md:text-[max(1rem,1.55vw)]">An AI compares the shipping papers. This gap is worth US$3,120.</p>
               <p className="mt-1 font-semibold">This is a demo business I created. The system is real. Try it.</p>
             </div>
             <Link href="/?s=2210" className="btn btn-main min-h-14 shrink-0 px-7 text-xl">Find the 60 cartons</Link>
