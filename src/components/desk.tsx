@@ -55,27 +55,27 @@ export function Desk({ view }: { view: View }) {
   const row = (c: Check) => (
     <li key={c.id}>
       <button type="button" onClick={() => show(c.id)} aria-pressed={!sheet && c.id === check?.id}
-        className="flex min-h-11 w-full items-center justify-between gap-3 rounded-lg px-3 py-2 text-left hover:bg-[#dce8dc] aria-pressed:bg-[#d0e0d1]">
+        className="flex min-h-11 w-full items-center justify-between gap-3 px-3 py-2 text-left hover:bg-pine/10 aria-pressed:bg-pine aria-pressed:text-cream">
         <span className="font-semibold">{c.title}</span>
-        {c.money !== undefined && <span className="shrink-0 text-red">{usd(c.money)}</span>}
+        {c.money !== undefined && <span className={`shrink-0 font-bold ${!sheet && c.id === check?.id ? 'text-gold' : 'text-red'}`}>{usd(c.money)}</span>}
       </button>
     </li>
   )
   const group = (title: string, items: Check[]) => items.length > 0 && (
-    <section><h2 className="px-3 text-lg font-bold">{title}</h2><ul className="mt-1">{items.map(row)}</ul></section>
+    <section><h2 className="shout px-3 text-3xl">{title}</h2><ul className="mt-1">{items.map(row)}</ul></section>
   )
   if (!check) return <p className="text-lg">No line on these papers could be compared.</p>
 
   return (
-    <div className="grid gap-x-12 gap-y-10 lg:grid-cols-[minmax(0,1fr)_21rem]">
-      <section aria-label="The papers" className="min-w-0">
-        <div aria-live="polite" className="flex min-h-[5.5rem] flex-col justify-end md:min-h-[6.5rem]">
-          <h1 className="text-2xl leading-tight font-bold tracking-tight md:text-4xl">{sheet ? `Pick any number on the ${paperName[sheet.kind]} to change it` : question && check.status === 'ask' ? `Is “${question.b}” the same food as “${question.a}”?` : check.says.replaceAll("'", '’')}</h1>
+    <div className="bg-gold"><div className="mx-auto grid max-w-[106rem] lg:grid-cols-[minmax(0,1fr)_25rem]">
+      <section aria-label="The papers" className="min-w-0 px-4 pt-6 pb-10 sm:px-8 lg:pt-8 lg:pl-12">
+        <div aria-live="polite" className="flex min-h-28 flex-col justify-end md:min-h-32">
+          <h1 className="shout text-4xl md:text-5xl xl:text-6xl">{sheet ? `Pick any number on the ${paperName[sheet.kind]} to change it` : question && check.status === 'ask' ? `Is “${question.b}” the same food as “${question.a}”?` : check.says.replaceAll("'", '’')}</h1>
         </div>
         <div className="mt-5 mb-6 flex flex-wrap gap-x-1 gap-y-1" role="group" aria-label="What to look at">
           {[null, ...sheets].map((s) => (
             <button key={s?.kind ?? 'all'} type="button" aria-pressed={open === (s?.kind ?? null)} onClick={() => { setOpen(s?.kind ?? null); setEdit(null) }}
-              className="min-h-11 rounded-lg px-3 font-semibold hover:bg-[#dce8dc] aria-pressed:bg-pine aria-pressed:text-white">
+              className="min-h-11 px-3 font-semibold hover:bg-pine/15 aria-pressed:bg-pine aria-pressed:text-cream">
               {s ? `${capital(paperName[s.kind])}${s.fresh ? ' (corrected)' : ''}` : 'Side by side'}
             </button>
           ))}
@@ -113,20 +113,20 @@ export function Desk({ view }: { view: View }) {
         </div>
       </section>
 
-      <div className="flex flex-col gap-7 lg:pt-2">
+      <div className="flex flex-col gap-7 bg-cream px-1 pt-8 pb-12 sm:px-5 lg:px-6">
         {group('Doesn’t agree', fix)}
         {group('Needs your answer', asks)}
         {group('Can’t be read', unclear)}
-        {!fix.length && !asks.length && <h2 className="px-3 text-lg font-bold">{unclear.length ? 'Everything that could be read agrees' : 'Nothing left to fix'}</h2>}
+        {!fix.length && !asks.length && <h2 className="shout px-3 text-3xl">{unclear.length ? 'Everything that could be read agrees' : 'Nothing left to fix'}</h2>}
         {group('Accepted', left)}
         <details>
-          <summary className="min-h-11 rounded-lg px-3 py-2 font-bold hover:bg-[#dce8dc]">{match.length} checks agree</summary>
+          <summary className="min-h-11 px-3 py-2 font-bold hover:bg-pine/10">{match.length} checks agree</summary>
           <ul className="mt-1 max-h-80 overflow-y-auto">{match.map(row)}</ul>
         </details>
         <MailBox key={`${slug}${view.round}${fix.map((c) => c.id + c.says)}`} view={view} count={fix.length} asking={asks.length > 0} busy={busy}
           onCorrected={() => act(() => openCorrected(slug), () => { setPicked(null); setTouched(null) })} />
         {slug !== 'own' && <button type="button" className="link self-start px-3" disabled={busy} onClick={() => act(() => startAgain(slug), () => { setPicked(null); setTouched(null); setEdit(null) })}>Start this shipment again</button>}
       </div>
-    </div>
+    </div></div>
   )
 }

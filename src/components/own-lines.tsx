@@ -28,7 +28,7 @@ export function OwnLines({ own }: { own: Own | null }) {
       <div className="grid gap-x-12 gap-y-8 lg:grid-cols-2">
         {(['order', 'invoice'] as const).map((paper) => (
           <fieldset key={paper} className="min-w-0">
-            <legend className="text-xl font-bold">{paper === 'order' ? 'Your order' : 'Their invoice'}</legend>
+            <legend className="shout text-3xl">{paper === 'order' ? 'Your order' : 'Their invoice'}</legend>
             <div className="mt-2 hidden grid-cols-[1fr_5rem_5rem_6rem] gap-2 text-sm font-semibold sm:grid" aria-hidden>{columns.map(([key, label]) => <span key={key}>{label}</span>)}</div>
             {rows[paper].map((row, i) => (
               <div key={i} className="mt-2 grid grid-cols-3 gap-2 sm:grid-cols-[1fr_5rem_5rem_6rem]">

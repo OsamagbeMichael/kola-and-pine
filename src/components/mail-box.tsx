@@ -13,7 +13,7 @@ export function MailBox({ view, count, asking, busy, onCorrected }: { view: View
 
   if (view.mailed) return (
     <section className="px-3">
-      <h2 className="text-lg font-bold">Email approved</h2>
+      <h2 className="shout text-3xl">Email approved</h2>
       <p className="mt-1">This is a demo, so it wasn’t sent.</p>
       <details className="mt-1"><summary className="min-h-11 py-2 font-semibold underline underline-offset-3">Read it</summary><p className="text-sm whitespace-pre-line">{view.mailed}</p></details>
       {view.more && <button type="button" className="btn btn-main mt-3" disabled={busy} onClick={onCorrected}>{busy ? 'Checking' : 'Open the corrected papers'}</button>}

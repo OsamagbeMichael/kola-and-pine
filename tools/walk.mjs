@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url'
 const out = fileURLToPath(new URL('./tmp/', import.meta.url)); mkdirSync(out, { recursive: true })
 const exe = process.env.CHROME ?? globSync(`${process.env.HOME}/Library/Caches/ms-playwright/chromium-*/**/{Chromium,Google Chrome for Testing}`).find((p) => p.includes('MacOS'))
 const browser = await chromium.launch({ executablePath: exe })
-const base = 'http://localhost:3095'
+const base = process.env.URL ?? 'http://localhost:3095'
 let failed = 0
 const ok = (yes, what) => { if (!yes) failed++; console.log(`${yes ? 'ok  ' : 'FAIL'} ${what}`) }
 
@@ -16,13 +16,13 @@ async function walk(name, width, height) {
   page.on('console', (m) => ['error', 'warning'].includes(m.type()) && noise.push(m.text()))
   page.on('pageerror', (e) => noise.push(e.message))
   const h1 = () => page.locator('h1').innerText()
-  const says = async (text, what) => { try { await page.waitForFunction((t) => document.querySelector('h1')?.innerText.replaceAll(/\s+/g, ' ').includes(t), text, { timeout: 8000 }); ok(true, `${name}: ${what}`) } catch { ok(false, `${name}: ${what} (heading: ${await h1()})`) } }
+  const says = async (text, what) => { try { await page.waitForFunction((t) => document.querySelector('h1')?.innerText.toLowerCase().replaceAll(/\s+/g, ' ').includes(t.toLowerCase()), text, { timeout: 8000 }); ok(true, `${name}: ${what}`) } catch { ok(false, `${name}: ${what} (heading: ${await h1()})`) } }
   const click = (role, label, exact = true) => page.getByRole(role, { name: label, exact }).first().click()
   const flat = async (where) => ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${name}: no sideways scroll, ${where}`)
   const shot = (n) => page.screenshot({ path: `${out}${name}-${n}.png` })
   const settle = () => page.waitForTimeout(1500)
 
-  await page.goto(base); if (name === 'desk') { await page.waitForTimeout(350); await shot('0-apart') }
+  await page.goto(base); ok(await page.locator('.gone').count() === 120, `${name}: 60 empty places on each of the two walls`); await flat('poster'); await click('link', 'Find the 60 cartons'); await page.locator('.stage').waitFor(); if (name === 'desk') { await page.waitForTimeout(350); await shot('0-apart') }
   await says('60 cartons', 'opens on 480 and 420'); await settle(); await flat('first view')
   // one number changed: no longer caught, then caught again
   await page.locator('.num[aria-label^="Packing list"]').first().click(); await page.getByLabel(/New number/).waitFor(); await page.keyboard.type('480'); await page.keyboard.press('Enter')
