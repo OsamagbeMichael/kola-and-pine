@@ -1,0 +1,69 @@
+{
+ "on": "2026-12-30",
+ "by": "claude-code sonnet",
+ "demo": {
+  "fields": 612,
+  "fieldsRight": 611,
+  "planted": 12,
+  "found": 12,
+  "falseAlarms": 0,
+  "joins": 73,
+  "joined": 67,
+  "askedOk": 6,
+  "wrong": 0,
+  "tricky": 4,
+  "trickyAsked": 4,
+  "extra": 0,
+  "clean": 4,
+  "cleanOk": 4,
+  "papers": 27
+ },
+ "first": {
+  "fields": 526,
+  "fieldsRight": 520,
+  "planted": 7,
+  "found": 7,
+  "falseAlarms": 0,
+  "joins": 38,
+  "joined": 30,
+  "askedOk": 8,
+  "wrong": 0,
+  "tricky": 2,
+  "trickyAsked": 2,
+  "extra": 0,
+  "clean": 2,
+  "cleanOk": 2,
+  "papers": 28
+ },
+ "blind": {
+  "fields": 298,
+  "fieldsRight": 297,
+  "planted": 7,
+  "found": 7,
+  "falseAlarms": 0,
+  "joins": 22,
+  "joined": 19,
+  "askedOk": 3,
+  "wrong": 0,
+  "tricky": 1,
+  "trickyAsked": 1,
+  "extra": 0,
+  "clean": 1,
+  "cleanOk": 1,
+  "papers": 16
+ },
+ "changed": {
+  "tried": 783,
+  "caught": 771,
+  "slipped": {
+   "2217 invoice amount": 1,
+   "h4 invoice pack": 1,
+   "h5 packing gross": 4,
+   "h5 packing totalGross": 1,
+   "h7 packing qty": 1,
+   "h7 packing pack": 2,
+   "j2 invoice pack": 1,
+   "j2 packing net": 1
+  }
+ }
+}

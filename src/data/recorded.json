@@ -1,0 +1,3395 @@
+{
+ "9fb6bc0bb9600b5b4c4af47d": {
+  "task": "read",
+  "about": "2210-order",
+  "by": "claude-code sonnet",
+  "ms": 6698,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      32,
+      33
+     ],
+     "qty": [
+      34
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      36
+     ],
+     "price": [
+      38
+     ],
+     "pricePer": "package",
+     "amount": [
+      39
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      40,
+      41
+     ],
+     "qty": [
+      42
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      44
+     ],
+     "price": [
+      46
+     ],
+     "pricePer": "package",
+     "amount": [
+      47
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      48,
+      49
+     ],
+     "qty": [
+      50
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      52
+     ],
+     "price": [
+      54
+     ],
+     "pricePer": "package",
+     "amount": [
+      55
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      56,
+      57
+     ],
+     "qty": [
+      58
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      60
+     ],
+     "price": [
+      62
+     ],
+     "pricePer": "package",
+     "amount": [
+      63
+     ],
+     "net": [],
+     "gross": []
+    }
+   ],
+   "totalPackages": [],
+   "totalNet": [],
+   "totalGross": [],
+   "totalAmount": [
+    66
+   ],
+   "container": []
+  }
+ },
+ "2f06b4978ecab99d9bac8486": {
+  "task": "read",
+  "about": "2210-invoice",
+  "by": "claude-code sonnet",
+  "ms": 5678,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      35,
+      36,
+      37
+     ],
+     "qty": [
+      38
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      40
+     ],
+     "price": [
+      42
+     ],
+     "pricePer": "package",
+     "amount": [
+      43
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      44,
+      45,
+      46
+     ],
+     "qty": [
+      47
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      49
+     ],
+     "price": [
+      51
+     ],
+     "pricePer": "package",
+     "amount": [
+      53
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      54,
+      55,
+      56
+     ],
+     "qty": [
+      57
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      59
+     ],
+     "price": [
+      61
+     ],
+     "pricePer": "package",
+     "amount": [
+      63
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      64,
+      65,
+      66
+     ],
+     "qty": [
+      67
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      69
+     ],
+     "price": [
+      71
+     ],
+     "pricePer": "package",
+     "amount": [
+      73
+     ],
+     "net": [],
+     "gross": []
+    }
+   ],
+   "totalPackages": [],
+   "totalNet": [],
+   "totalGross": [],
+   "totalAmount": [
+    76
+   ],
+   "container": []
+  }
+ },
+ "e48a6450b087a5ee78e2aee7": {
+  "task": "read",
+  "about": "2210-packing",
+  "by": "claude-code sonnet",
+  "ms": 6145,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      33,
+      34,
+      35
+     ],
+     "qty": [
+      36
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      38
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      40
+     ],
+     "gross": [
+      41
+     ]
+    },
+    {
+     "name": [
+      42,
+      43
+     ],
+     "qty": [
+      44
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      46
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      48
+     ],
+     "gross": [
+      49
+     ]
+    },
+    {
+     "name": [
+      50,
+      51
+     ],
+     "qty": [
+      52
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      54
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      56
+     ],
+     "gross": [
+      57
+     ]
+    },
+    {
+     "name": [
+      58,
+      59
+     ],
+     "qty": [
+      60
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      62
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      64
+     ],
+     "gross": [
+      65
+     ]
+    }
+   ],
+   "totalPackages": [
+    67
+   ],
+   "totalNet": [
+    68
+   ],
+   "totalGross": [
+    69
+   ],
+   "totalAmount": [],
+   "container": [
+    71,
+    72,
+    73
+   ]
+  }
+ },
+ "dd4ce299344ef17cab67e8d1": {
+  "task": "read",
+  "about": "2210-lading",
+  "by": "claude-code sonnet",
+  "ms": 5261,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [],
+   "totalPackages": [
+    52
+   ],
+   "totalNet": [],
+   "totalGross": [
+    59
+   ],
+   "totalAmount": [],
+   "container": [
+    65,
+    66,
+    67
+   ]
+  }
+ },
+ "d5131a3c2de7c460aaf78450": {
+  "task": "read",
+  "about": "2210-invoice-2",
+  "by": "claude-code sonnet",
+  "ms": 5600,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      35,
+      36,
+      37
+     ],
+     "qty": [
+      38
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      40
+     ],
+     "price": [
+      42
+     ],
+     "pricePer": "package",
+     "amount": [
+      43
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      44,
+      45,
+      46
+     ],
+     "qty": [
+      47
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      49
+     ],
+     "price": [
+      51
+     ],
+     "pricePer": "package",
+     "amount": [
+      53
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      54,
+      55,
+      56
+     ],
+     "qty": [
+      57
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      59
+     ],
+     "price": [
+      61
+     ],
+     "pricePer": "package",
+     "amount": [
+      63
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      64,
+      65,
+      66
+     ],
+     "qty": [
+      67
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      69
+     ],
+     "price": [
+      71
+     ],
+     "pricePer": "package",
+     "amount": [
+      73
+     ],
+     "net": [],
+     "gross": []
+    }
+   ],
+   "totalPackages": [],
+   "totalNet": [],
+   "totalGross": [],
+   "totalAmount": [
+    76
+   ],
+   "container": []
+  }
+ },
+ "6612f0c7bc6548fa8ea419ee": {
+  "task": "read",
+  "about": "2214-order",
+  "by": "claude-code sonnet",
+  "ms": 5080,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      31,
+      32
+     ],
+     "qty": [
+      33
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      35
+     ],
+     "price": [
+      37
+     ],
+     "pricePer": "package",
+     "amount": [
+      39
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      40,
+      41,
+      42
+     ],
+     "qty": [
+      43
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      45
+     ],
+     "price": [
+      47
+     ],
+     "pricePer": "package",
+     "amount": [
+      49
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      50,
+      51
+     ],
+     "qty": [
+      52
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      54
+     ],
+     "price": [
+      56
+     ],
+     "pricePer": "package",
+     "amount": [
+      57
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      58,
+      59
+     ],
+     "qty": [
+      60
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      62
+     ],
+     "price": [
+      64
+     ],
+     "pricePer": "package",
+     "amount": [
+      65
+     ],
+     "net": [],
+     "gross": []
+    }
+   ],
+   "totalPackages": [],
+   "totalNet": [],
+   "totalGross": [],
+   "totalAmount": [
+    68
+   ],
+   "container": []
+  }
+ },
+ "a3b44d325731d3a7589f3775": {
+  "task": "read",
+  "about": "2214-invoice",
+  "by": "claude-code sonnet",
+  "ms": 6444,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      34,
+      35,
+      36
+     ],
+     "qty": [
+      37
+     ],
+     "qtyIn": "kg",
+     "pack": [
+      39
+     ],
+     "price": [
+      41
+     ],
+     "pricePer": "kg",
+     "amount": [
+      43
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      44,
+      45,
+      46
+     ],
+     "qty": [
+      47
+     ],
+     "qtyIn": "kg",
+     "pack": [
+      49
+     ],
+     "price": [
+      51
+     ],
+     "pricePer": "kg",
+     "amount": [
+      53
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      54,
+      55,
+      56
+     ],
+     "qty": [
+      57
+     ],
+     "qtyIn": "kg",
+     "pack": [
+      59
+     ],
+     "price": [
+      61
+     ],
+     "pricePer": "kg",
+     "amount": [
+      63
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      64,
+      65,
+      66
+     ],
+     "qty": [
+      67
+     ],
+     "qtyIn": "kg",
+     "pack": [
+      69
+     ],
+     "price": [
+      71
+     ],
+     "pricePer": "kg",
+     "amount": [
+      73
+     ],
+     "net": [],
+     "gross": []
+    }
+   ],
+   "totalPackages": [],
+   "totalNet": [],
+   "totalGross": [],
+   "totalAmount": [
+    76
+   ],
+   "container": []
+  }
+ },
+ "a604f70a1a2508b3d5934076": {
+  "task": "read",
+  "about": "2214-packing",
+  "by": "claude-code sonnet",
+  "ms": 5384,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      32,
+      33,
+      34,
+      35
+     ],
+     "qty": [
+      36
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      38
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      40
+     ],
+     "gross": [
+      41
+     ]
+    },
+    {
+     "name": [
+      42,
+      43,
+      44,
+      45
+     ],
+     "qty": [
+      46
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      48
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      50
+     ],
+     "gross": [
+      51
+     ]
+    },
+    {
+     "name": [
+      52,
+      53
+     ],
+     "qty": [
+      54
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      56
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      58
+     ],
+     "gross": [
+      59
+     ]
+    },
+    {
+     "name": [
+      60,
+      61
+     ],
+     "qty": [
+      62
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      64
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      66
+     ],
+     "gross": [
+      67
+     ]
+    },
+    {
+     "name": [
+      68,
+      69
+     ],
+     "qty": [
+      70
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      72
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      74
+     ],
+     "gross": [
+      75
+     ]
+    }
+   ],
+   "totalPackages": [
+    77
+   ],
+   "totalNet": [
+    78
+   ],
+   "totalGross": [
+    79
+   ],
+   "totalAmount": [],
+   "container": [
+    81,
+    82,
+    83
+   ]
+  }
+ },
+ "9b3149c2324ed78801a1e443": {
+  "task": "read",
+  "about": "2214-lading",
+  "by": "claude-code sonnet",
+  "ms": 4416,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [],
+   "totalPackages": [
+    51
+   ],
+   "totalNet": [],
+   "totalGross": [
+    58
+   ],
+   "totalAmount": [],
+   "container": [
+    63,
+    64,
+    65
+   ]
+  }
+ },
+ "44b44dfe77247f47c067c760": {
+  "task": "read",
+  "about": "2214-invoice-2",
+  "by": "claude-code sonnet",
+  "ms": 5143,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      34,
+      35,
+      36
+     ],
+     "qty": [
+      37
+     ],
+     "qtyIn": "kg",
+     "pack": [
+      39
+     ],
+     "price": [
+      41
+     ],
+     "pricePer": "kg",
+     "amount": [
+      43
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      44,
+      45,
+      46
+     ],
+     "qty": [
+      47
+     ],
+     "qtyIn": "kg",
+     "pack": [
+      49
+     ],
+     "price": [
+      51
+     ],
+     "pricePer": "kg",
+     "amount": [
+      53
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      54,
+      55,
+      56
+     ],
+     "qty": [
+      57
+     ],
+     "qtyIn": "kg",
+     "pack": [
+      59
+     ],
+     "price": [
+      61
+     ],
+     "pricePer": "kg",
+     "amount": [
+      63
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      64,
+      65,
+      66
+     ],
+     "qty": [
+      67
+     ],
+     "qtyIn": "kg",
+     "pack": [
+      69
+     ],
+     "price": [
+      71
+     ],
+     "pricePer": "kg",
+     "amount": [
+      73
+     ],
+     "net": [],
+     "gross": []
+    }
+   ],
+   "totalPackages": [],
+   "totalNet": [],
+   "totalGross": [],
+   "totalAmount": [
+    76
+   ],
+   "container": []
+  }
+ },
+ "09c9d4d7b7dfe127807fc692": {
+  "task": "read",
+  "about": "2217-order",
+  "by": "claude-code sonnet",
+  "ms": 6349,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      32,
+      33
+     ],
+     "qty": [
+      34
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      36
+     ],
+     "price": [
+      38
+     ],
+     "pricePer": "package",
+     "amount": [
+      39
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      40,
+      41
+     ],
+     "qty": [
+      42
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      44
+     ],
+     "price": [
+      46
+     ],
+     "pricePer": "package",
+     "amount": [
+      47
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      48,
+      49,
+      50
+     ],
+     "qty": [
+      51
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      53
+     ],
+     "price": [
+      55
+     ],
+     "pricePer": "package",
+     "amount": [
+      56
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      57,
+      58
+     ],
+     "qty": [
+      59
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      61
+     ],
+     "price": [
+      63
+     ],
+     "pricePer": "package",
+     "amount": [
+      64
+     ],
+     "net": [],
+     "gross": []
+    }
+   ],
+   "totalPackages": [],
+   "totalNet": [],
+   "totalGross": [],
+   "totalAmount": [
+    67
+   ],
+   "container": []
+  }
+ },
+ "a47801c7cf17a3b10be2c091": {
+  "task": "read",
+  "about": "2217-invoice",
+  "by": "claude-code sonnet",
+  "ms": 6366,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      31,
+      32,
+      33
+     ],
+     "qty": [
+      34
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      36
+     ],
+     "price": [
+      38
+     ],
+     "pricePer": "package",
+     "amount": [
+      40,
+      41
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      42,
+      43,
+      44
+     ],
+     "qty": [
+      45
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      47
+     ],
+     "price": [
+      49
+     ],
+     "pricePer": "package",
+     "amount": [
+      51,
+      52
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      53,
+      54,
+      55,
+      56,
+      57
+     ],
+     "qty": [
+      58
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      60
+     ],
+     "price": [
+      62
+     ],
+     "pricePer": "package",
+     "amount": [
+      64,
+      65
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      66,
+      67
+     ],
+     "qty": [
+      68
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      70
+     ],
+     "price": [
+      72
+     ],
+     "pricePer": "package",
+     "amount": [
+      74,
+      75
+     ],
+     "net": [],
+     "gross": []
+    }
+   ],
+   "totalPackages": [],
+   "totalNet": [],
+   "totalGross": [],
+   "totalAmount": [
+    79,
+    80
+   ],
+   "container": []
+  }
+ },
+ "6761007b38ebcdefdf8a1aa5": {
+  "task": "read",
+  "about": "2217-packing",
+  "by": "claude-code sonnet",
+  "ms": 5017,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      34,
+      35
+     ],
+     "qty": [
+      36
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      38
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      40,
+      41
+     ],
+     "gross": [
+      42,
+      43
+     ]
+    },
+    {
+     "name": [
+      44,
+      45,
+      46
+     ],
+     "qty": [
+      47
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      49
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      51
+     ],
+     "gross": [
+      52
+     ]
+    },
+    {
+     "name": [
+      53,
+      54,
+      55,
+      56
+     ],
+     "qty": [
+      57
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      59
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      61
+     ],
+     "gross": [
+      62
+     ]
+    },
+    {
+     "name": [
+      63,
+      64
+     ],
+     "qty": [
+      65
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      67
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      69,
+      70
+     ],
+     "gross": [
+      71,
+      72
+     ]
+    }
+   ],
+   "totalPackages": [
+    74
+   ],
+   "totalNet": [
+    75,
+    76
+   ],
+   "totalGross": [
+    77,
+    78
+   ],
+   "totalAmount": [],
+   "container": [
+    80,
+    81,
+    82
+   ]
+  }
+ },
+ "94d73e4ef17eb153d6191f5d": {
+  "task": "read",
+  "about": "2217-lading",
+  "by": "claude-code sonnet",
+  "ms": 4146,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [],
+   "totalPackages": [
+    52
+   ],
+   "totalNet": [],
+   "totalGross": [
+    58
+   ],
+   "totalAmount": [],
+   "container": [
+    65,
+    66,
+    67
+   ]
+  }
+ },
+ "09143ed1909a750c573aa3b7": {
+  "task": "read",
+  "about": "2221-order",
+  "by": "claude-code sonnet",
+  "ms": 5161,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      31,
+      32,
+      33
+     ],
+     "qty": [
+      34
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      36
+     ],
+     "price": [
+      38
+     ],
+     "pricePer": "package",
+     "amount": [
+      40
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      41,
+      42,
+      43
+     ],
+     "qty": [
+      44
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      46
+     ],
+     "price": [
+      48
+     ],
+     "pricePer": "package",
+     "amount": [
+      49
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      50,
+      51
+     ],
+     "qty": [
+      52
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      54
+     ],
+     "price": [
+      56
+     ],
+     "pricePer": "package",
+     "amount": [
+      58
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      59
+     ],
+     "qty": [
+      60
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      62
+     ],
+     "price": [
+      64
+     ],
+     "pricePer": "package",
+     "amount": [
+      65
+     ],
+     "net": [],
+     "gross": []
+    }
+   ],
+   "totalPackages": [],
+   "totalNet": [],
+   "totalGross": [],
+   "totalAmount": [
+    68
+   ],
+   "container": []
+  }
+ },
+ "a15272cecb09a0c90f67c11e": {
+  "task": "read",
+  "about": "2221-invoice",
+  "by": "claude-code sonnet",
+  "ms": 5065,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      32,
+      33
+     ],
+     "qty": [
+      34
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      36
+     ],
+     "price": [
+      38
+     ],
+     "pricePer": "package",
+     "amount": [
+      40
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      41,
+      42,
+      43
+     ],
+     "qty": [
+      44
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      46
+     ],
+     "price": [
+      48
+     ],
+     "pricePer": "package",
+     "amount": [
+      50
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      51,
+      52
+     ],
+     "qty": [
+      53
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      55
+     ],
+     "price": [
+      57
+     ],
+     "pricePer": "package",
+     "amount": [
+      59
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      60,
+      61,
+      62
+     ],
+     "qty": [
+      63
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      65
+     ],
+     "price": [
+      67
+     ],
+     "pricePer": "package",
+     "amount": [
+      69
+     ],
+     "net": [],
+     "gross": []
+    }
+   ],
+   "totalPackages": [],
+   "totalNet": [],
+   "totalGross": [],
+   "totalAmount": [
+    70
+   ],
+   "container": []
+  }
+ },
+ "e7fda8bfcd41834c5bfdbb22": {
+  "task": "read",
+  "about": "2221-packing",
+  "by": "claude-code sonnet",
+  "ms": 4579,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      32,
+      33,
+      34
+     ],
+     "qty": [
+      35
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      37
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      39
+     ],
+     "gross": [
+      40
+     ]
+    },
+    {
+     "name": [
+      41,
+      42
+     ],
+     "qty": [
+      43
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      45
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      47
+     ],
+     "gross": [
+      48
+     ]
+    },
+    {
+     "name": [
+      49
+     ],
+     "qty": [
+      50
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      52
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      54
+     ],
+     "gross": [
+      55
+     ]
+    }
+   ],
+   "totalPackages": [
+    57
+   ],
+   "totalNet": [
+    58
+   ],
+   "totalGross": [
+    59
+   ],
+   "totalAmount": [],
+   "container": [
+    61,
+    62,
+    63
+   ]
+  }
+ },
+ "ce59cb76d334037c994eb3d9": {
+  "task": "read",
+  "about": "2221-lading",
+  "by": "claude-code sonnet",
+  "ms": 4074,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [],
+   "totalPackages": [
+    51
+   ],
+   "totalNet": [],
+   "totalGross": [
+    58
+   ],
+   "totalAmount": [],
+   "container": [
+    64,
+    65,
+    66
+   ]
+  }
+ },
+ "40dba986247dcb54fd2548d1": {
+  "task": "read",
+  "about": "2221-invoice-2",
+  "by": "claude-code sonnet",
+  "ms": 5136,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      32,
+      33,
+      34
+     ],
+     "qty": [
+      35
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      37
+     ],
+     "price": [
+      39
+     ],
+     "pricePer": "package",
+     "amount": [
+      41
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      42,
+      43,
+      44
+     ],
+     "qty": [
+      45
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      47
+     ],
+     "price": [
+      49
+     ],
+     "pricePer": "package",
+     "amount": [
+      51
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      52,
+      53
+     ],
+     "qty": [
+      54
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      56
+     ],
+     "price": [
+      58
+     ],
+     "pricePer": "package",
+     "amount": [
+      60
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      61,
+      62,
+      63
+     ],
+     "qty": [
+      64
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      66
+     ],
+     "price": [
+      68
+     ],
+     "pricePer": "package",
+     "amount": [
+      70
+     ],
+     "net": [],
+     "gross": []
+    }
+   ],
+   "totalPackages": [],
+   "totalNet": [],
+   "totalGross": [],
+   "totalAmount": [
+    73
+   ],
+   "container": []
+  }
+ },
+ "bb95eef312ac373b30e212a8": {
+  "task": "read",
+  "about": "2221-packing-3",
+  "by": "claude-code sonnet",
+  "ms": 5236,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      32,
+      33,
+      34
+     ],
+     "qty": [
+      35
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      37
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      39
+     ],
+     "gross": [
+      40
+     ]
+    },
+    {
+     "name": [
+      41,
+      42
+     ],
+     "qty": [
+      43
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      45
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      47
+     ],
+     "gross": [
+      48
+     ]
+    },
+    {
+     "name": [
+      49
+     ],
+     "qty": [
+      50
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      52
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      54
+     ],
+     "gross": [
+      55
+     ]
+    },
+    {
+     "name": [
+      56
+     ],
+     "qty": [
+      57
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      59
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      61
+     ],
+     "gross": [
+      62
+     ]
+    }
+   ],
+   "totalPackages": [
+    64
+   ],
+   "totalNet": [
+    65
+   ],
+   "totalGross": [
+    66
+   ],
+   "totalAmount": [],
+   "container": [
+    68,
+    69,
+    70
+   ]
+  }
+ },
+ "d068fc01da122bff5e95f195": {
+  "task": "read",
+  "about": "2226-order",
+  "by": "claude-code sonnet",
+  "ms": 4816,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      31,
+      32,
+      33
+     ],
+     "qty": [
+      34
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      36
+     ],
+     "price": [
+      38
+     ],
+     "pricePer": "package",
+     "amount": [
+      40
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      41
+     ],
+     "qty": [
+      42
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      44
+     ],
+     "price": [
+      46
+     ],
+     "pricePer": "package",
+     "amount": [
+      47
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      48,
+      49,
+      50
+     ],
+     "qty": [
+      51
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      53
+     ],
+     "price": [
+      55
+     ],
+     "pricePer": "package",
+     "amount": [
+      56
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      57,
+      58,
+      59
+     ],
+     "qty": [
+      60
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      62
+     ],
+     "price": [
+      64
+     ],
+     "pricePer": "package",
+     "amount": [
+      66
+     ],
+     "net": [],
+     "gross": []
+    }
+   ],
+   "totalPackages": [],
+   "totalNet": [],
+   "totalGross": [],
+   "totalAmount": [
+    69
+   ],
+   "container": []
+  }
+ },
+ "6507fa124f5331c33a2318af": {
+  "task": "read",
+  "about": "2226-invoice",
+  "by": "claude-code sonnet",
+  "ms": 5026,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      31,
+      32,
+      33,
+      34
+     ],
+     "qty": [
+      35
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      37
+     ],
+     "price": [
+      39
+     ],
+     "pricePer": "package",
+     "amount": [
+      41
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      42,
+      43,
+      44
+     ],
+     "qty": [
+      45
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      47
+     ],
+     "price": [
+      49
+     ],
+     "pricePer": "package",
+     "amount": [
+      51
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      52,
+      53,
+      54
+     ],
+     "qty": [
+      55
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      57
+     ],
+     "price": [
+      59
+     ],
+     "pricePer": "package",
+     "amount": [
+      61
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      62,
+      63,
+      64
+     ],
+     "qty": [
+      65
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      67
+     ],
+     "price": [
+      69
+     ],
+     "pricePer": "package",
+     "amount": [
+      71
+     ],
+     "net": [],
+     "gross": []
+    }
+   ],
+   "totalPackages": [],
+   "totalNet": [],
+   "totalGross": [],
+   "totalAmount": [
+    74
+   ],
+   "container": []
+  }
+ },
+ "3def4602423abf6b5722796d": {
+  "task": "read",
+  "about": "2226-packing",
+  "by": "claude-code sonnet",
+  "ms": 6173,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      32,
+      33
+     ],
+     "qty": [
+      34
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      36
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      38
+     ],
+     "gross": [
+      39
+     ]
+    },
+    {
+     "name": [
+      40,
+      41
+     ],
+     "qty": [
+      42
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      44
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      46
+     ],
+     "gross": [
+      47
+     ]
+    },
+    {
+     "name": [
+      48,
+      49
+     ],
+     "qty": [
+      50
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      52
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      54
+     ],
+     "gross": [
+      55
+     ]
+    },
+    {
+     "name": [
+      56,
+      57,
+      58
+     ],
+     "qty": [
+      59
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      61
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      63
+     ],
+     "gross": [
+      64
+     ]
+    }
+   ],
+   "totalPackages": [
+    66
+   ],
+   "totalNet": [
+    67
+   ],
+   "totalGross": [
+    68
+   ],
+   "totalAmount": [],
+   "container": [
+    70,
+    71,
+    72
+   ]
+  }
+ },
+ "2e9885f60eba31b158a8c973": {
+  "task": "read",
+  "about": "2226-lading",
+  "by": "claude-code sonnet",
+  "ms": 5162,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [],
+   "totalPackages": [
+    51
+   ],
+   "totalNet": [],
+   "totalGross": [
+    57
+   ],
+   "totalAmount": [],
+   "container": [
+    61,
+    62,
+    63
+   ]
+  }
+ },
+ "4b5f0bee11ea9bc2f560e910": {
+  "task": "read",
+  "about": "2226-invoice-2",
+  "by": "claude-code sonnet",
+  "ms": 4971,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      31,
+      32,
+      33,
+      34
+     ],
+     "qty": [
+      35
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      37
+     ],
+     "price": [
+      39
+     ],
+     "pricePer": "package",
+     "amount": [
+      41
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      42,
+      43,
+      44
+     ],
+     "qty": [
+      45
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      47
+     ],
+     "price": [
+      49
+     ],
+     "pricePer": "package",
+     "amount": [
+      51
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      52,
+      53,
+      54,
+      55
+     ],
+     "qty": [
+      56
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      58
+     ],
+     "price": [
+      60
+     ],
+     "pricePer": "package",
+     "amount": [
+      62
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      63,
+      64,
+      65
+     ],
+     "qty": [
+      66
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      68
+     ],
+     "price": [
+      70
+     ],
+     "pricePer": "package",
+     "amount": [
+      72
+     ],
+     "net": [],
+     "gross": []
+    }
+   ],
+   "totalPackages": [],
+   "totalNet": [],
+   "totalGross": [],
+   "totalAmount": [
+    75
+   ],
+   "container": []
+  }
+ },
+ "984480078f9d9583829275a6": {
+  "task": "read",
+  "about": "2226-packing-2",
+  "by": "claude-code sonnet",
+  "ms": 5295,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      32,
+      33
+     ],
+     "qty": [
+      34
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      36
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      38
+     ],
+     "gross": [
+      39
+     ]
+    },
+    {
+     "name": [
+      40,
+      41
+     ],
+     "qty": [
+      42
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      44
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      46
+     ],
+     "gross": [
+      47
+     ]
+    },
+    {
+     "name": [
+      48,
+      49
+     ],
+     "qty": [
+      50
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      52
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      54
+     ],
+     "gross": [
+      55
+     ]
+    },
+    {
+     "name": [
+      56,
+      57,
+      58
+     ],
+     "qty": [
+      59
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      61
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      63
+     ],
+     "gross": [
+      64
+     ]
+    }
+   ],
+   "totalPackages": [
+    66
+   ],
+   "totalNet": [
+    67
+   ],
+   "totalGross": [
+    68
+   ],
+   "totalAmount": [],
+   "container": [
+    70,
+    71,
+    72
+   ]
+  }
+ },
+ "5ac2641b6d5ffed3e292574f": {
+  "task": "read",
+  "about": "2226-lading-2",
+  "by": "claude-code sonnet",
+  "ms": 4140,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [],
+   "totalPackages": [
+    51
+   ],
+   "totalNet": [],
+   "totalGross": [
+    57
+   ],
+   "totalAmount": [],
+   "container": [
+    61,
+    62,
+    63
+   ]
+  }
+ },
+ "e35650970895eb333ea85f76": {
+  "task": "match",
+  "about": "2210 names",
+  "by": "claude-code sonnet",
+  "ms": 7120,
+  "on": "2026-12-30",
+  "answer": {
+   "foods": [
+    {
+     "lines": [
+      {
+       "id": "order-1",
+       "sure": true,
+       "why": "Egusi, shelled melon seed"
+      },
+      {
+       "id": "invoice-1",
+       "sure": true,
+       "why": "Melon seed is egusi"
+      },
+      {
+       "id": "packing-1",
+       "sure": true,
+       "why": "Shelled melon seeds are egusi"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-2",
+       "sure": true,
+       "why": "Ogbono, bush mango seed"
+      },
+      {
+       "id": "invoice-2",
+       "sure": true,
+       "why": "Dika nut kernels are ogbono"
+      },
+      {
+       "id": "packing-2",
+       "sure": true,
+       "why": "Ogbono seed"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-3",
+       "sure": true,
+       "why": "Ground crayfish"
+      },
+      {
+       "id": "invoice-3",
+       "sure": true,
+       "why": "Milled dried crayfish is ground crayfish"
+      },
+      {
+       "id": "packing-3",
+       "sure": true,
+       "why": "Crayfish powder is ground crayfish"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-4",
+       "sure": true,
+       "why": "Ijebu garri"
+      },
+      {
+       "id": "invoice-4",
+       "sure": true,
+       "why": "Garri is cassava granules"
+      },
+      {
+       "id": "packing-4",
+       "sure": true,
+       "why": "Garri Ijebu"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "bd3465f5ccf3588bfdfde9b3": {
+  "task": "match",
+  "about": "2214 names",
+  "by": "claude-code sonnet",
+  "ms": 10370,
+  "on": "2026-12-30",
+  "answer": {
+   "foods": [
+    {
+     "lines": [
+      {
+       "id": "order-1",
+       "sure": true,
+       "why": "Gari, roasted cassava granules"
+      },
+      {
+       "id": "packing-1",
+       "sure": true,
+       "why": "Gari, white"
+      },
+      {
+       "id": "packing-2",
+       "sure": true,
+       "why": "Gari, white"
+      },
+      {
+       "id": "invoice-1",
+       "sure": true,
+       "why": "Roasted cassava meal is a plain description of gari"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-2",
+       "sure": true,
+       "why": "Zomi palm oil"
+      },
+      {
+       "id": "packing-3",
+       "sure": true,
+       "why": "Zomi oil is zomi palm oil"
+      },
+      {
+       "id": "invoice-2",
+       "sure": false,
+       "why": "Could be ordinary red palm oil, not zomi"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-3",
+       "sure": true,
+       "why": "Prekese, Tetrapleura tetraptera fruit"
+      },
+      {
+       "id": "invoice-3",
+       "sure": true,
+       "why": "Aidan fruit is another name for prekese"
+      },
+      {
+       "id": "packing-4",
+       "sure": true,
+       "why": "Prekese pods are the dried fruit"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-4",
+       "sure": true,
+       "why": "Shito, Ghanaian pepper sauce"
+      },
+      {
+       "id": "packing-5",
+       "sure": true,
+       "why": "Shito sauce is shito"
+      },
+      {
+       "id": "invoice-4",
+       "sure": false,
+       "why": "Could be shito, or a Western black peppercorn sauce"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "f79b4a3f7604ae831b855dbd": {
+  "task": "match",
+  "about": "2217 names",
+  "by": "claude-code sonnet",
+  "ms": 8114,
+  "on": "2026-12-30",
+  "answer": {
+   "foods": [
+    {
+     "lines": [
+      {
+       "id": "order-1",
+       "sure": true,
+       "why": "Fonio, white"
+      },
+      {
+       "id": "invoice-1",
+       "sure": true,
+       "why": "Fonio blanc, hulled"
+      },
+      {
+       "id": "packing-1",
+       "sure": true,
+       "why": "Hulled fonio"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-2",
+       "sure": true,
+       "why": "Dried bissap, hibiscus sabdariffa flowers"
+      },
+      {
+       "id": "invoice-2",
+       "sure": true,
+       "why": "Dried hibiscus flowers are bissap"
+      },
+      {
+       "id": "packing-2",
+       "sure": true,
+       "why": "Bissap flowers"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-3",
+       "sure": true,
+       "why": "Baobab fruit powder"
+      },
+      {
+       "id": "invoice-3",
+       "sure": true,
+       "why": "Pain de singe is baobab fruit"
+      },
+      {
+       "id": "packing-3",
+       "sure": true,
+       "why": "Baobab fruit powder"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-4",
+       "sure": true,
+       "why": "Peanut paste"
+      },
+      {
+       "id": "invoice-4",
+       "sure": true,
+       "why": "Pâte d'arachide is peanut paste"
+      },
+      {
+       "id": "packing-4",
+       "sure": true,
+       "why": "Pâte d'arachide is peanut paste"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "713f27feaf7dc9a04ab6656f": {
+  "task": "match",
+  "about": "2221 names",
+  "by": "claude-code sonnet",
+  "ms": 9165,
+  "on": "2026-12-30",
+  "answer": {
+   "foods": [
+    {
+     "lines": [
+      {
+       "id": "order-1",
+       "sure": true,
+       "why": "Iru is fermented locust beans"
+      },
+      {
+       "id": "packing-1",
+       "sure": true,
+       "why": "Locust beans (iru), same food"
+      },
+      {
+       "id": "invoice-1",
+       "sure": false,
+       "why": "Ogiri is often fermented sesame or melon seed, not locust beans"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-2",
+       "sure": true,
+       "why": "Elubo is yam flour"
+      },
+      {
+       "id": "invoice-2",
+       "sure": true,
+       "why": "Brown yam flour"
+      },
+      {
+       "id": "packing-2",
+       "sure": true,
+       "why": "Yam flour"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-3",
+       "sure": true,
+       "why": "Uziza seed is Piper guineense"
+      },
+      {
+       "id": "invoice-3",
+       "sure": true,
+       "why": "Ashanti pepper is another name for Piper guineense"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-4",
+       "sure": true,
+       "why": "Kuli-kuli is fried peanut cake snack"
+      },
+      {
+       "id": "packing-3",
+       "sure": true,
+       "why": "Kuli-kuli"
+      },
+      {
+       "id": "invoice-4",
+       "sure": false,
+       "why": "Could be plain fried peanuts instead of kuli-kuli"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "2654165f91509c5802dab80e": {
+  "task": "match",
+  "about": "2221 names",
+  "by": "claude-code sonnet",
+  "ms": 7246,
+  "on": "2026-12-30",
+  "answer": {
+   "foods": [
+    {
+     "lines": [
+      {
+       "id": "order-1",
+       "sure": true,
+       "why": "Iru is fermented locust beans"
+      },
+      {
+       "id": "invoice-1",
+       "sure": true,
+       "why": "Fermented locust beans, same as iru"
+      },
+      {
+       "id": "packing-1",
+       "sure": true,
+       "why": "Locust beans, named iru"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-2",
+       "sure": true,
+       "why": "Elubo is yam flour"
+      },
+      {
+       "id": "invoice-2",
+       "sure": true,
+       "why": "Yam flour; brown is just colour"
+      },
+      {
+       "id": "packing-2",
+       "sure": true,
+       "why": "Yam flour"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-3",
+       "sure": true,
+       "why": "Uziza is Piper guineense seed"
+      },
+      {
+       "id": "invoice-3",
+       "sure": true,
+       "why": "Ashanti pepper is another name for Piper guineense, uziza"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-4",
+       "sure": true,
+       "why": "Kuli-kuli, fried peanut cake"
+      },
+      {
+       "id": "packing-3",
+       "sure": true,
+       "why": "Kuli-kuli"
+      },
+      {
+       "id": "invoice-4",
+       "sure": false,
+       "why": "Could be kuli-kuli, or coated fried peanuts, a different snack"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "0e79a2d5f7b267581777c8b3": {
+  "task": "match",
+  "about": "2221 names",
+  "by": "claude-code sonnet",
+  "ms": 7944,
+  "on": "2026-12-30",
+  "answer": {
+   "foods": [
+    {
+     "lines": [
+      {
+       "id": "order-1",
+       "sure": true,
+       "why": "Iru is fermented locust beans"
+      },
+      {
+       "id": "invoice-1",
+       "sure": true,
+       "why": "Fermented locust beans are iru"
+      },
+      {
+       "id": "packing-1",
+       "sure": true,
+       "why": "Locust beans (iru)"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-2",
+       "sure": true,
+       "why": "Elubo is yam flour"
+      },
+      {
+       "id": "invoice-2",
+       "sure": true,
+       "why": "Brown yam flour is elubo"
+      },
+      {
+       "id": "packing-2",
+       "sure": true,
+       "why": "Yam flour"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-3",
+       "sure": true,
+       "why": "Uziza seed, Piper guineense"
+      },
+      {
+       "id": "invoice-3",
+       "sure": true,
+       "why": "Ashanti pepper is another name for uziza seed"
+      },
+      {
+       "id": "packing-3",
+       "sure": false,
+       "why": "Uziza alone could be the leaf, not the seed"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-4",
+       "sure": true,
+       "why": "Kuli-kuli, fried peanut cake"
+      },
+      {
+       "id": "packing-4",
+       "sure": true,
+       "why": "Kuli-kuli"
+      },
+      {
+       "id": "invoice-4",
+       "sure": false,
+       "why": "Could be coated or salted fried peanuts, not kuli-kuli"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "96e4e5c22d0b685167983bd9": {
+  "task": "match",
+  "about": "2226 names",
+  "by": "claude-code sonnet",
+  "ms": 9457,
+  "on": "2026-12-30",
+  "answer": {
+   "foods": [
+    {
+     "lines": [
+      {
+       "id": "order-1",
+       "sure": true,
+       "why": "Uda, Negro pepper (Xylopia aethiopica)"
+      },
+      {
+       "id": "invoice-1",
+       "sure": true,
+       "why": "Grains of Selim is another name for Uda"
+      },
+      {
+       "id": "packing-1",
+       "sure": true,
+       "why": "Uda pods, same Xylopia pepper"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-2",
+       "sure": true,
+       "why": "Ehuru, the calabash nutmeg"
+      },
+      {
+       "id": "invoice-2",
+       "sure": true,
+       "why": "Calabash nutmeg is Ehuru"
+      },
+      {
+       "id": "packing-2",
+       "sure": true,
+       "why": "Ehuru seed, calabash nutmeg"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-3",
+       "sure": true,
+       "why": "Alligator pepper"
+      },
+      {
+       "id": "packing-3",
+       "sure": true,
+       "why": "Alligator pepper"
+      },
+      {
+       "id": "invoice-3",
+       "sure": false,
+       "why": "Grains of paradise are the seeds; the order line says pods, could be Aframomum danielli"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-4",
+       "sure": true,
+       "why": "Dried split ginger"
+      },
+      {
+       "id": "invoice-4",
+       "sure": true,
+       "why": "Dried split ginger"
+      },
+      {
+       "id": "packing-4",
+       "sure": true,
+       "why": "Dried split ginger"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "a8a8efef5acf5cab32c27e22": {
+  "task": "match",
+  "about": "2226 names",
+  "by": "claude-code sonnet",
+  "ms": 7977,
+  "on": "2026-12-30",
+  "answer": {
+   "foods": [
+    {
+     "lines": [
+      {
+       "id": "order-1",
+       "sure": true,
+       "why": "Uda, Negro pepper (Xylopia aethiopica)"
+      },
+      {
+       "id": "invoice-1",
+       "sure": true,
+       "why": "Grains of Selim is another name for Xylopia pepper"
+      },
+      {
+       "id": "packing-1",
+       "sure": true,
+       "why": "Uda pods, same Negro pepper"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-2",
+       "sure": true,
+       "why": "Ehuru, the calabash nutmeg"
+      },
+      {
+       "id": "invoice-2",
+       "sure": true,
+       "why": "Calabash nutmeg is ehuru"
+      },
+      {
+       "id": "packing-2",
+       "sure": true,
+       "why": "Ehuru seed, the calabash nutmeg"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-3",
+       "sure": true,
+       "why": "Alligator pepper pods"
+      },
+      {
+       "id": "invoice-3",
+       "sure": true,
+       "why": "Alligator pepper, whole pods"
+      },
+      {
+       "id": "packing-3",
+       "sure": true,
+       "why": "Alligator pepper, name shortened"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-4",
+       "sure": true,
+       "why": "Dried split ginger"
+      },
+      {
+       "id": "invoice-4",
+       "sure": true,
+       "why": "Dried split ginger, word order differs"
+      },
+      {
+       "id": "packing-4",
+       "sure": true,
+       "why": "Dry split ginger"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "8316643348e1dcd03fae8824": {
+  "task": "mail",
+  "about": "2210 email 1",
+  "by": "claude-code sonnet",
+  "ms": 5308,
+  "on": "2026-12-30",
+  "answer": {
+   "subject": "Order PO-2210: shelled egusi cartons",
+   "body": "Hi Bisi,\n\nThe papers for PO-2210 don't agree on the shelled egusi. The order and the invoice say 480 cartons. The packing list says 420 cartons.\n\nCould you check what was packed and agreed, and send us corrected papers?\n\nTunde\nKola & Pine Imports"
+  }
+ },
+ "e0654b9e19e87025b1f199c6": {
+  "task": "mail",
+  "about": "2210 email 2",
+  "by": "claude-code sonnet",
+  "ms": 3927,
+  "on": "2026-12-30",
+  "answer": {
+   "subject": "Order PO-2210: shelled egusi quantity",
+   "body": "Hi Bisi,\n\nThe papers for PO-2210 don't agree on the shelled egusi. The order says 480 cartons. The invoice says 420 cartons, listed as \"Melon seed, shelled\". The packing list also says 420 cartons, listed as \"Melon seeds (shelled)\".\n\nCould you check what was packed and what we agreed, and send us corrected papers?\n\nTunde\nKola & Pine Imports"
+  }
+ },
+ "6bae97c663ccf3b96959f492": {
+  "task": "mail",
+  "about": "2221 email 1",
+  "by": "claude-code sonnet",
+  "ms": 6682,
+  "on": "2026-12-30",
+  "answer": {
+   "subject": "Order PO-2221: papers don't agree",
+   "body": "Hi Emeka,\n\nThe papers for PO-2221 don't agree in a few places:\n\n- Kuli-kuli line total: the invoice (listed as \"Fried peanut snack\") says US$2,640.00. 110 × US$22.00 is US$2,420.00.\n- Total packages: the packing list says 340 packages. The bill of lading says 370 packages.\n- Gross weight: the packing list says 2,746 kg. The bill of lading says 2,908 kg.\n- Uziza seed: the order says 30 cartons. The invoice (listed as \"Ashanti pepper\") says 30 cartons. The packing list does not list it.\n\nCould you check what was packed and agreed, and send us corrected papers?\n\nTunde\nKola & Pine Imports"
+  }
+ },
+ "93cdaedb1b8876210662e804": {
+  "task": "mail",
+  "about": "2221 email 2",
+  "by": "claude-code sonnet",
+  "ms": 4268,
+  "on": "2026-12-30",
+  "answer": {
+   "subject": "Order PO-2221: packages, weight and uziza seed",
+   "body": "Hi Emeka,\n\nThe papers for PO-2221 don't agree on a few things:\n\n- Total packages: the packing list says 340 packages. The bill of lading says 370 packages.\n- Gross weight: the packing list says 2,746 kg. The bill of lading says 2,908 kg.\n- Uziza seed: the order says 30 cartons. The invoice lists \"Ashanti pepper\" at 30 cartons. The packing list does not list it.\n\nCould you check what was packed and agreed, and send us corrected papers?\n\nTunde\nKola & Pine Imports"
+  }
+ },
+ "9d22055df5f808955f2cfbbf": {
+  "task": "mail",
+  "about": "2226 email 1",
+  "by": "claude-code sonnet",
+  "ms": 4162,
+  "on": "2026-12-30",
+  "answer": {
+   "subject": "Order PO-2226: bag weight and container number",
+   "body": "Hi Efua,\n\nThe papers for PO-2226 don't agree on two things.\n\n- Ginger, dried, split (weight of one bag): the order says 25 kg and the invoice says 25 kg. The packing list says 20 kg.\n- Container number: the packing list says KPNU 222647 1. The bill of lading says KPNU 226247 1.\n\nCould you check what was packed and agreed, and send us corrected papers?\n\nTunde\nKola & Pine Imports"
+  }
+ },
+ "7bea6ca7cca5659e40330feb": {
+  "task": "mail",
+  "about": "2214 email 2",
+  "by": "claude-code sonnet",
+  "ms": 4151,
+  "on": "2026-12-30",
+  "answer": {
+   "subject": "Order PO-2214: shito and black pepper sauce",
+   "body": "Hi Kojo,\n\nThe papers for PO-2214 don't agree on two items:\n\n- Hot shito: The order says 80 cartons. The packing list says 80 cartons, listed as \"Shito sauce\". The invoice does not list it.\n- Black pepper sauce: The invoice says 480 kg. The order and the packing list do not list it.\n\nCould you check what was packed and what was agreed, and send us corrected papers?\n\nTunde\nKola & Pine Imports"
+  }
+ },
+ "7fc4ad764cff4c7d9affa2ac": {
+  "task": "mail",
+  "about": "2221 email 3",
+  "by": "claude-code sonnet",
+  "ms": 5461,
+  "on": "2026-12-30",
+  "answer": {
+   "subject": "Order PO-2221: kuli-kuli and fried peanut snack",
+   "body": "Hi Emeka,\n\nThe papers for PO-2221 don't agree on two items:\n\n- Kuli-kuli: the order and the packing list say 110 cartons. The invoice doesn't list it.\n- Fried peanut snack: the invoice says 110 cartons. The order and the packing list don't list it.\n\nCould you check what was packed and agreed, and send us corrected papers?\n\nTunde\nKola & Pine Imports"
+  }
+ },
+ "c08bfee1069f289311c9d831": {
+  "task": "mail",
+  "about": "2221 email 1",
+  "by": "claude-code sonnet",
+  "ms": 7938,
+  "on": "2026-12-30",
+  "answer": {
+   "subject": "Order PO-2221: papers don't agree",
+   "body": "Hi Emeka,\n\nThe papers for PO-2221 don't agree in a few places. Here is what each one says:\n\n- Fried peanut snack, line total: the invoice says US$2,640.00. 110 × US$22.00 is US$2,420.00.\n- Total packages: the packing list says 340 packages. The bill of lading says 370 packages.\n- Gross weight: the packing list says 2,746 kg. The bill of lading says 2,908 kg.\n- Uziza seed: the order says 30 cartons. The invoice lists it as \"Ashanti pepper\", 30 cartons. The packing list does not list it.\n- Kuli-kuli: the order says 110 cartons. The packing list says 110 cartons. The invoice does not list it.\n- Fried peanut snack, cartons: the invoice says 110 cartons. The order and the packing list do not list it.\n\nCould you check what was packed and what we agreed, and send us corrected papers?\n\nTunde\nKola & Pine Imports"
+  }
+ },
+ "9276495c33f4de3c7265e034": {
+  "task": "mail",
+  "about": "2221 email 2",
+  "by": "claude-code sonnet",
+  "ms": 7390,
+  "on": "2026-12-30",
+  "answer": {
+   "subject": "Order PO-2221: papers don't agree",
+   "body": "Hi Emeka,\n\nThe papers for PO-2221 don't agree in a few places. Here is what each one says:\n\n- Total packages: the packing list says 340 packages. The bill of lading says 370 packages.\n- Gross weight: the packing list says 2,746 kg. The bill of lading says 2,908 kg.\n- Uziza seed: the order says 30 cartons. The invoice says \"Ashanti pepper\", 30 cartons. The packing list does not list it.\n- Kuli-kuli: the order says 110 cartons. The packing list says 110 cartons. The invoice does not list it.\n- Fried peanut snack: the invoice says 110 cartons. The order and the packing list do not list it.\n\nCould you check what was packed and what we agreed, and send us corrected papers?\n\nTunde\nKola & Pine Imports"
+  }
+ },
+ "5b9b32649875cc946cbb8cf7": {
+  "task": "mail",
+  "about": "2226 email 1",
+  "by": "claude-code sonnet",
+  "ms": 4504,
+  "on": "2026-12-30",
+  "answer": {
+   "subject": "Order PO-2226: papers don't agree",
+   "body": "Hi Efua,\n\nThe papers for PO-2226 don't agree in a few places. Here is what each one says:\n\n- Dried split ginger, weight of one bag: the order and the invoice say 25 kg. The packing list says 20 kg.\n- Container number: the packing list says KPNU 222647 1. The bill of lading says KPNU 226247 1.\n- Alligator pepper pods: the order says 25 cartons. The packing list says 25 cartons. The invoice does not list it.\n- Grains of paradise: the invoice says 25 cartons. The order and the packing list do not list it.\n\nCould you check what was packed and what we agreed, and send us corrected papers?\n\nTunde\nKola & Pine Imports"
+  }
+ },
+ "b5a8a14c04bc3323c5b1dea2": {
+  "task": "mail",
+  "about": "2214 email 2",
+  "by": "claude-code sonnet",
+  "ms": 5542,
+  "on": "2026-12-30",
+  "answer": {
+   "subject": "Order PO-2214: palm oil on the papers",
+   "body": "Hi Kojo,\n\nThe papers for PO-2214 don't agree on the palm oil:\n\n- Zomi palm oil: the order says 150 cartons. The invoice doesn't list it. The packing list says \"Zomi oil\", 150 cartons.\n- Red palm oil: the invoice says 1,800 kg. The order and the packing list don't list it.\n\nCould you check what was packed and what we agreed, and send us corrected papers?\n\nTunde\nKola & Pine Imports"
+  }
+ },
+ "e334e67a48494b31a55325da": {
+  "task": "mail",
+  "about": "2221 email 3",
+  "by": "claude-code sonnet",
+  "ms": 6129,
+  "on": "2026-12-30",
+  "answer": {
+   "subject": "Order PO-2221: papers don't agree on items",
+   "body": "Hi Emeka,\n\nThe papers for PO-2221 don't agree on some items. Here is what each one says:\n\n- Uziza seed: the order says 30 cartons. The invoice says \"Ashanti pepper\", 30 cartons. The packing list doesn't list it.\n- Uziza: the packing list says 30 cartons. The order and the invoice don't list it.\n\nCould you check what was packed and what we agreed, and send us corrected papers?\n\nTunde\nKola & Pine Imports"
+  }
+ },
+ "5b4c1c0221b2553b940bf7de": {
+  "task": "mail",
+  "about": "2221 email 1",
+  "by": "claude-code sonnet",
+  "ms": 9513,
+  "on": "2026-12-30",
+  "answer": {
+   "subject": "Order PO-2221: papers don't agree",
+   "body": "Hi Emeka,\n\nThe papers for PO-2221 don't agree in some places. Here is what each one says:\n\n- Kuli-kuli: the invoice (\"Fried peanut snack\") shows a line total of US$2,640.00. 110 × US$22.00 is US$2,420.00.\n- Total packages: the packing list says 340 packages. The bill of lading says 370 packages.\n- Gross weight: the packing list says 2,746 kg. The bill of lading says 2,908 kg.\n- Iru (locust beans): the order says 70 cartons. The packing list (\"Locust beans (iru)\") says 70 cartons. It is not listed on the invoice.\n- Ogiri, fermented: the invoice says 70 cartons. It is not listed on the order or the packing list.\n- Uziza seed: the order says 30 cartons. The invoice (\"Ashanti pepper\") says 30 cartons. It is not listed on the packing list.\n\nCould you check what was packed and what we agreed, and send us corrected papers?\n\nTunde\nKola & Pine Imports"
+  }
+ },
+ "2a6b15b781ee048c46264b70": {
+  "task": "mail",
+  "about": "2214 email 2",
+  "by": "claude-code sonnet",
+  "ms": 7691,
+  "on": "2026-12-30",
+  "answer": {
+   "subject": "Order PO-2214: items don't match across papers",
+   "body": "Hi Kojo,\n\nThe papers for PO-2214 don't agree on a few items. Here is what each one says:\n\n- Zomi palm oil: The order says 150 cartons. The packing list says 150 cartons, written as \"Zomi oil\". The invoice doesn't list it.\n- Red palm oil: The invoice says 1,800 kg. The order and the packing list don't list it.\n- Shito, hot: The order says 80 cartons. The packing list says 80 cartons, written as \"Shito sauce\". The invoice doesn't list it.\n- Black pepper sauce: The invoice says 480 kg. The order and the packing list don't list it.\n\nCould you check what was packed and what we agreed, and send us corrected papers?\n\nTunde\nKola & Pine Imports"
+  }
+ },
+ "da4079253351317ff748ff51": {
+  "task": "mail",
+  "about": "2221 email 3",
+  "by": "claude-code sonnet",
+  "ms": 4626,
+  "on": "2026-12-30",
+  "answer": {
+   "subject": "Order PO-2221: item names and quantities",
+   "body": "Hi Emeka,\n\nThe papers for PO-2221 don't agree on a few items. Here is what each one says:\n\n- Uziza seed: The order says 30 cartons. The invoice lists 30 cartons as \"Ashanti pepper\". The packing list doesn't list it.\n- Uziza: The order and the invoice don't list it. The packing list says 30 cartons.\n- Kuli-kuli: The order says 110 cartons. The packing list says 110 cartons. The invoice doesn't list it.\n- Fried peanut snack: The invoice says 110 cartons. The order and the packing list don't list it.\n\nCould you check what was packed and what we agreed, and send us corrected papers?\n\nTunde\nKola & Pine Imports"
+  }
+ },
+ "af2f84b193c2a1c694c3c05d": {
+  "task": "mail",
+  "about": "2221 email 1",
+  "by": "claude-code sonnet",
+  "ms": 9649,
+  "on": "2026-12-30",
+  "answer": {
+   "subject": "Order PO-2221: papers don't agree",
+   "body": "Hi Emeka,\n\nThe papers for PO-2221 don't agree in a few places. Here is what each one says:\n\n- Fried peanut snack line total: the invoice says US$2,640.00. 110 × US$22.00 is US$2,420.00.\n- Total packages: the packing list says 340 packages. The bill of lading says 370 packages.\n- Gross weight: the packing list says 2,746 kg. The bill of lading says 2,908 kg.\n- Iru (locust beans): the order says 70 cartons. The packing list says 70 cartons. It is not listed on the invoice.\n- Ogiri, fermented: the invoice says 70 cartons. It is not listed on the order or the packing list.\n- Uziza seed: the order says 30 cartons. The invoice says 30 cartons, under the name \"Ashanti pepper\". It is not listed on the packing list.\n- Kuli-kuli: the order says 110 cartons. The packing list says 110 cartons. It is not listed on the invoice.\n- Fried peanut snack: the invoice says 110 cartons. It is not listed on the order or the packing list.\n\nCould you check what was packed and what we agreed, and send us corrected papers?\n\nTunde\nKola & Pine Imports"
+  }
+ },
+ "9a43206f160e9c77feab1940": {
+  "task": "mail",
+  "about": "2214 email 1",
+  "by": "claude-code sonnet",
+  "ms": 5611,
+  "on": "2026-12-30",
+  "answer": {
+   "subject": "Order PO-2214: gari price check",
+   "body": "Hi Kojo,\n\nThe papers for PO-2214 don't agree on the price of the white gari. Our order says \"Gari, white\" at US$17.50 a bag. That works out to US$0.70 a kg. The invoice says \"Roasted cassava meal\" at US$0.78 a kg.\n\nCould you check what was packed and agreed, and send us corrected papers?\n\nTunde\nKola & Pine Imports"
+  }
+ },
+ "117fa3d2d1caa68815040198": {
+  "task": "mail",
+  "about": "2214 email 1",
+  "by": "claude-code sonnet",
+  "ms": 6608,
+  "on": "2026-12-30",
+  "answer": {
+   "subject": "Order PO-2214: price and items don't match",
+   "body": "Hi Kojo,\n\nThe papers for PO-2214 don't agree on a few items. Here is what each one says:\n\n- White gari, price: Our order says \"Gari, white\" at US$17.50 a bag, which works out to US$0.70 a kg. The invoice says \"Roasted cassava meal\" at US$0.78 a kg.\n- Hot shito: The order says 80 cartons. The packing list says 80 cartons of \"Shito sauce\". The invoice doesn't list it.\n- Black pepper sauce: The invoice says 480 kg. The order and the packing list don't list it.\n\nCould you check what was packed and what we agreed, and send us corrected papers?\n\nTunde\nKola & Pine Imports"
+  }
+ },
+ "f7fd5183fb7c838f4c0b03dd": {
+  "task": "mail",
+  "about": "2214 email 1",
+  "by": "claude-code sonnet",
+  "ms": 8130,
+  "on": "2026-12-30",
+  "answer": {
+   "subject": "Order PO-2214: papers don't agree",
+   "body": "Hi Kojo,\n\nThe papers for PO-2214 don't agree on a few items:\n\n- White gari, price: The order says \"Gari, white\" at US$17.50 a bag. That works out to US$0.70 a kg. The invoice says \"Roasted cassava meal\" at US$0.78 a kg.\n- Zomi palm oil: The order says 150 cartons. The packing list says \"Zomi oil\", 150 cartons. The invoice does not list it.\n- Red palm oil: The invoice says 1,800 kg. The order and the packing list do not list it.\n\nCould you check what was packed and what we agreed, and send us corrected papers?\n\nTunde\nKola & Pine Imports"
+  }
+ },
+ "cdb3a6e896cb82e3b29fb1b8": {
+  "task": "mail",
+  "about": "2214 email 1",
+  "by": "claude-code sonnet",
+  "ms": 7092,
+  "on": "2026-12-30",
+  "answer": {
+   "subject": "Order PO-2214: papers don't agree",
+   "body": "Hi Kojo,\n\nThe papers for PO-2214 don't agree on a few items. Here is what each one says:\n\n- Gari, white (price): The order says US$17.50 a bag. The invoice calls it \"Roasted cassava meal\" and says US$0.78 a kg. The order price works out to US$0.70 a kg.\n- Zomi palm oil: The order says 150 cartons. The packing list says 150 cartons (\"Zomi oil\"). It is not on the invoice.\n- Red palm oil: The invoice says 1,800 kg. It is not on the order or the packing list.\n- Shito, hot: The order says 80 cartons. The packing list says 80 cartons (\"Shito sauce\"). It is not on the invoice.\n- Black pepper sauce: The invoice says 480 kg. It is not on the order or the packing list.\n\nCould you check what was packed and what we agreed, and send us corrected papers?\n\nTunde\nKola & Pine Imports"
+  }
+ }
+}

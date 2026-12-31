@@ -1,0 +1,4178 @@
+{
+ "f50a0e65ad60dd033ebd72fd": {
+  "task": "read",
+  "about": "h1-order",
+  "by": "claude-code sonnet",
+  "ms": 5678,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      28,
+      29
+     ],
+     "qty": [
+      30
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      32
+     ],
+     "price": [
+      34
+     ],
+     "pricePer": "package",
+     "amount": [
+      36
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      37,
+      38
+     ],
+     "qty": [
+      39
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      41
+     ],
+     "price": [
+      43
+     ],
+     "pricePer": "package",
+     "amount": [
+      45
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      46,
+      47,
+      48
+     ],
+     "qty": [
+      49
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      51
+     ],
+     "price": [
+      53
+     ],
+     "pricePer": "package",
+     "amount": [
+      54
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      55,
+      56
+     ],
+     "qty": [
+      57
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      59
+     ],
+     "price": [
+      61
+     ],
+     "pricePer": "package",
+     "amount": [
+      63
+     ],
+     "net": [],
+     "gross": []
+    }
+   ],
+   "totalPackages": [],
+   "totalNet": [],
+   "totalGross": [],
+   "totalAmount": [
+    66
+   ],
+   "container": []
+  }
+ },
+ "e28996a0ecb20e1e2573751d": {
+  "task": "read",
+  "about": "h1-invoice",
+  "by": "claude-code sonnet",
+  "ms": 5829,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      29,
+      30,
+      31
+     ],
+     "qty": [
+      32
+     ],
+     "qtyIn": "kg",
+     "pack": [
+      34
+     ],
+     "price": [
+      36
+     ],
+     "pricePer": "kg",
+     "amount": [
+      38
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      39,
+      40,
+      41
+     ],
+     "qty": [
+      42
+     ],
+     "qtyIn": "kg",
+     "pack": [
+      44
+     ],
+     "price": [
+      46
+     ],
+     "pricePer": "kg",
+     "amount": [
+      48
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      49,
+      50,
+      51
+     ],
+     "qty": [
+      52
+     ],
+     "qtyIn": "kg",
+     "pack": [
+      54
+     ],
+     "price": [
+      56
+     ],
+     "pricePer": "kg",
+     "amount": [
+      58
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      59,
+      60,
+      61
+     ],
+     "qty": [
+      62
+     ],
+     "qtyIn": "kg",
+     "pack": [
+      64
+     ],
+     "price": [
+      66
+     ],
+     "pricePer": "kg",
+     "amount": [
+      68
+     ],
+     "net": [],
+     "gross": []
+    }
+   ],
+   "totalPackages": [],
+   "totalNet": [],
+   "totalGross": [],
+   "totalAmount": [
+    71
+   ],
+   "container": []
+  }
+ },
+ "d3e13d66bc98f0c535b162a6": {
+  "task": "read",
+  "about": "h1-packing",
+  "by": "claude-code sonnet",
+  "ms": 5375,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      29,
+      30
+     ],
+     "qty": [
+      31
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      33
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      35
+     ],
+     "gross": [
+      36
+     ]
+    },
+    {
+     "name": [
+      37,
+      38
+     ],
+     "qty": [
+      39
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      41
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      43
+     ],
+     "gross": [
+      44
+     ]
+    },
+    {
+     "name": [
+      45,
+      46
+     ],
+     "qty": [
+      47
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      49
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      51
+     ],
+     "gross": [
+      52
+     ]
+    },
+    {
+     "name": [
+      53,
+      54,
+      55
+     ],
+     "qty": [
+      56
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      58
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      60
+     ],
+     "gross": [
+      61
+     ]
+    }
+   ],
+   "totalPackages": [
+    63
+   ],
+   "totalNet": [
+    64
+   ],
+   "totalGross": [
+    65
+   ],
+   "totalAmount": [],
+   "container": [
+    67,
+    68,
+    69
+   ]
+  }
+ },
+ "553a08e87a03b97ab35dbf3a": {
+  "task": "read",
+  "about": "h1-lading",
+  "by": "claude-code sonnet",
+  "ms": 4936,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [],
+   "totalPackages": [
+    48
+   ],
+   "totalNet": [],
+   "totalGross": [
+    50
+   ],
+   "totalAmount": [],
+   "container": [
+    54,
+    55,
+    56
+   ]
+  }
+ },
+ "3f8c865e584d4f27d65353d1": {
+  "task": "read",
+  "about": "h2-order",
+  "by": "claude-code sonnet",
+  "ms": 4948,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      28,
+      29
+     ],
+     "qty": [
+      30
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      32
+     ],
+     "price": [
+      34
+     ],
+     "pricePer": "package",
+     "amount": [
+      36
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      37,
+      38,
+      39
+     ],
+     "qty": [
+      40
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      42
+     ],
+     "price": [
+      44
+     ],
+     "pricePer": "package",
+     "amount": [
+      46
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      47,
+      48,
+      49
+     ],
+     "qty": [
+      50
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      52
+     ],
+     "price": [
+      54
+     ],
+     "pricePer": "package",
+     "amount": [
+      55
+     ],
+     "net": [],
+     "gross": []
+    }
+   ],
+   "totalPackages": [],
+   "totalNet": [],
+   "totalGross": [],
+   "totalAmount": [
+    58
+   ],
+   "container": []
+  }
+ },
+ "45aa9007652f8dfafb3965b1": {
+  "task": "read",
+  "about": "h2-invoice",
+  "by": "claude-code sonnet",
+  "ms": 5176,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      31,
+      32,
+      33
+     ],
+     "qty": [
+      34
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      36
+     ],
+     "price": [
+      38
+     ],
+     "pricePer": "package",
+     "amount": [
+      39
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      40,
+      41,
+      42
+     ],
+     "qty": [
+      43
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      45
+     ],
+     "price": [
+      47
+     ],
+     "pricePer": "package",
+     "amount": [
+      49
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      50,
+      51
+     ],
+     "qty": [
+      53
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      55
+     ],
+     "price": [
+      57
+     ],
+     "pricePer": "package",
+     "amount": [
+      59
+     ],
+     "net": [],
+     "gross": []
+    }
+   ],
+   "totalPackages": [],
+   "totalNet": [],
+   "totalGross": [],
+   "totalAmount": [
+    62
+   ],
+   "container": []
+  }
+ },
+ "ae7e92ce8b498f46b8ec3467": {
+  "task": "read",
+  "about": "h2-packing",
+  "by": "claude-code sonnet",
+  "ms": 5020,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      29,
+      30
+     ],
+     "qty": [
+      31
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      33
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      35
+     ],
+     "gross": [
+      36
+     ]
+    },
+    {
+     "name": [
+      37,
+      38
+     ],
+     "qty": [
+      39
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      41
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      43
+     ],
+     "gross": [
+      44
+     ]
+    },
+    {
+     "name": [
+      45
+     ],
+     "qty": [
+      46
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      48
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      50
+     ],
+     "gross": [
+      51
+     ]
+    }
+   ],
+   "totalPackages": [
+    53
+   ],
+   "totalNet": [
+    54
+   ],
+   "totalGross": [
+    55
+   ],
+   "totalAmount": [],
+   "container": [
+    57,
+    58,
+    59
+   ]
+  }
+ },
+ "fbf57d03a201823a8efec35b": {
+  "task": "read",
+  "about": "h2-lading",
+  "by": "claude-code sonnet",
+  "ms": 4166,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [],
+   "totalPackages": [
+    48
+   ],
+   "totalNet": [],
+   "totalGross": [
+    50
+   ],
+   "totalAmount": [],
+   "container": [
+    54,
+    55,
+    56
+   ]
+  }
+ },
+ "9c52a61c46a52c4fbd7314bb": {
+  "task": "read",
+  "about": "h3-order",
+  "by": "claude-code sonnet",
+  "ms": 4891,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      28,
+      29
+     ],
+     "qty": [
+      30
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      32
+     ],
+     "price": [
+      34
+     ],
+     "pricePer": "package",
+     "amount": [
+      35
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      36,
+      37
+     ],
+     "qty": [
+      38
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      40
+     ],
+     "price": [
+      42
+     ],
+     "pricePer": "package",
+     "amount": [
+      44
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      45
+     ],
+     "qty": [
+      46
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      48
+     ],
+     "price": [
+      50
+     ],
+     "pricePer": "package",
+     "amount": [
+      51
+     ],
+     "net": [],
+     "gross": []
+    }
+   ],
+   "totalPackages": [],
+   "totalNet": [],
+   "totalGross": [],
+   "totalAmount": [
+    54
+   ],
+   "container": []
+  }
+ },
+ "f8c1b5bec79268a2c77bb08e": {
+  "task": "read",
+  "about": "h3-invoice",
+  "by": "claude-code sonnet",
+  "ms": 4688,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      31,
+      32,
+      33
+     ],
+     "qty": [
+      34
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      36
+     ],
+     "price": [
+      38
+     ],
+     "pricePer": "package",
+     "amount": [
+      40
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      41,
+      42
+     ],
+     "qty": [
+      43
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      45
+     ],
+     "price": [
+      47
+     ],
+     "pricePer": "package",
+     "amount": [
+      49
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      50,
+      51,
+      52
+     ],
+     "qty": [
+      53
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      55
+     ],
+     "price": [
+      57
+     ],
+     "pricePer": "package",
+     "amount": [
+      59
+     ],
+     "net": [],
+     "gross": []
+    }
+   ],
+   "totalPackages": [],
+   "totalNet": [],
+   "totalGross": [],
+   "totalAmount": [
+    62
+   ],
+   "container": []
+  }
+ },
+ "10526ba7070b7c7982ae9c00": {
+  "task": "read",
+  "about": "h3-packing",
+  "by": "claude-code sonnet",
+  "ms": 5791,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      29
+     ],
+     "qty": [
+      30
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      32
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      34
+     ],
+     "gross": [
+      35
+     ]
+    },
+    {
+     "name": [
+      36,
+      37
+     ],
+     "qty": [
+      38
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      40
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      42
+     ],
+     "gross": [
+      43
+     ]
+    },
+    {
+     "name": [
+      44,
+      45
+     ],
+     "qty": [
+      46
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      48
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      50
+     ],
+     "gross": [
+      51
+     ]
+    }
+   ],
+   "totalPackages": [
+    53
+   ],
+   "totalNet": [
+    54
+   ],
+   "totalGross": [
+    55
+   ],
+   "totalAmount": [],
+   "container": [
+    57,
+    58,
+    59
+   ]
+  }
+ },
+ "587b40e473c60e0c68921f64": {
+  "task": "read",
+  "about": "h3-lading",
+  "by": "claude-code sonnet",
+  "ms": 4417,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [],
+   "totalPackages": [
+    48
+   ],
+   "totalNet": [],
+   "totalGross": [
+    50
+   ],
+   "totalAmount": [],
+   "container": [
+    54,
+    55,
+    56
+   ]
+  }
+ },
+ "9462f14460b060972b078941": {
+  "task": "read",
+  "about": "h4-order",
+  "by": "claude-code sonnet",
+  "ms": 4962,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      28,
+      29
+     ],
+     "qty": [
+      30
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      32
+     ],
+     "price": [
+      34
+     ],
+     "pricePer": "package",
+     "amount": [
+      35
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      36,
+      37
+     ],
+     "qty": [
+      38
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      40
+     ],
+     "price": [
+      42
+     ],
+     "pricePer": "package",
+     "amount": [
+      44
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      45,
+      46
+     ],
+     "qty": [
+      47
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      49
+     ],
+     "price": [
+      51
+     ],
+     "pricePer": "package",
+     "amount": [
+      52
+     ],
+     "net": [],
+     "gross": []
+    }
+   ],
+   "totalPackages": [],
+   "totalNet": [],
+   "totalGross": [],
+   "totalAmount": [
+    55
+   ],
+   "container": []
+  }
+ },
+ "3f2854482c1911ef82e70e75": {
+  "task": "read",
+  "about": "h4-invoice",
+  "by": "claude-code sonnet",
+  "ms": 4672,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      28,
+      29
+     ],
+     "qty": [
+      30
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      32
+     ],
+     "price": [
+      34
+     ],
+     "pricePer": "package",
+     "amount": [
+      36
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      37,
+      38,
+      39
+     ],
+     "qty": [
+      40
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      42
+     ],
+     "price": [
+      44
+     ],
+     "pricePer": "package",
+     "amount": [
+      46
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      47,
+      48,
+      49
+     ],
+     "qty": [
+      50
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      52
+     ],
+     "price": [
+      54
+     ],
+     "pricePer": "package",
+     "amount": [
+      56
+     ],
+     "net": [],
+     "gross": []
+    }
+   ],
+   "totalPackages": [],
+   "totalNet": [],
+   "totalGross": [],
+   "totalAmount": [
+    59
+   ],
+   "container": []
+  }
+ },
+ "6d7c79cccac2794e4343dd0a": {
+  "task": "read",
+  "about": "h4-packing",
+  "by": "claude-code sonnet",
+  "ms": 4746,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      29
+     ],
+     "qty": [
+      30
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      32
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      34
+     ],
+     "gross": [
+      35
+     ]
+    },
+    {
+     "name": [
+      36,
+      37
+     ],
+     "qty": [
+      38
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      40
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      42
+     ],
+     "gross": [
+      43
+     ]
+    },
+    {
+     "name": [
+      44,
+      45
+     ],
+     "qty": [
+      46
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      48
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      50
+     ],
+     "gross": [
+      51
+     ]
+    }
+   ],
+   "totalPackages": [
+    53
+   ],
+   "totalNet": [
+    54
+   ],
+   "totalGross": [
+    55
+   ],
+   "totalAmount": [],
+   "container": [
+    57,
+    58,
+    59
+   ]
+  }
+ },
+ "6d3c4894593781ccb30c3236": {
+  "task": "read",
+  "about": "h4-lading",
+  "by": "claude-code sonnet",
+  "ms": 5401,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [],
+   "totalPackages": [
+    48
+   ],
+   "totalNet": [],
+   "totalGross": [
+    50
+   ],
+   "totalAmount": [],
+   "container": [
+    54,
+    55,
+    56
+   ]
+  }
+ },
+ "f46f2b8a7d37acf9bdfa5150": {
+  "task": "read",
+  "about": "h5-order",
+  "by": "claude-code sonnet",
+  "ms": 4984,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      28,
+      29,
+      30
+     ],
+     "qty": [
+      31
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      33
+     ],
+     "price": [
+      35
+     ],
+     "pricePer": "package",
+     "amount": [
+      37
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      38,
+      39
+     ],
+     "qty": [
+      40
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      42
+     ],
+     "price": [
+      44
+     ],
+     "pricePer": "package",
+     "amount": [
+      46
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      47,
+      48
+     ],
+     "qty": [
+      49
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      51
+     ],
+     "price": [
+      53
+     ],
+     "pricePer": "package",
+     "amount": [
+      54
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      55,
+      56
+     ],
+     "qty": [
+      57
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      59
+     ],
+     "price": [
+      61
+     ],
+     "pricePer": "package",
+     "amount": [
+      63
+     ],
+     "net": [],
+     "gross": []
+    }
+   ],
+   "totalPackages": [],
+   "totalNet": [],
+   "totalGross": [],
+   "totalAmount": [
+    66
+   ],
+   "container": []
+  }
+ },
+ "d1821c478a9b62881e9d69d2": {
+  "task": "read",
+  "about": "h5-invoice",
+  "by": "claude-code sonnet",
+  "ms": 4950,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      27,
+      28,
+      29,
+      30,
+      31
+     ],
+     "qty": [
+      32
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      34
+     ],
+     "price": [
+      36
+     ],
+     "pricePer": "package",
+     "amount": [
+      38,
+      39
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      40,
+      41
+     ],
+     "qty": [
+      42
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      44
+     ],
+     "price": [
+      46
+     ],
+     "pricePer": "package",
+     "amount": [
+      48,
+      49
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      50,
+      51
+     ],
+     "qty": [
+      52
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      54
+     ],
+     "price": [
+      56
+     ],
+     "pricePer": "package",
+     "amount": [
+      58,
+      59
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      60,
+      61
+     ],
+     "qty": [
+      62
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      64
+     ],
+     "price": [
+      66
+     ],
+     "pricePer": "package",
+     "amount": [
+      68,
+      69
+     ],
+     "net": [],
+     "gross": []
+    }
+   ],
+   "totalPackages": [],
+   "totalNet": [],
+   "totalGross": [],
+   "totalAmount": [
+    73,
+    74
+   ],
+   "container": []
+  }
+ },
+ "bd97738fcbaaa55dd58771c9": {
+  "task": "read",
+  "about": "h5-packing",
+  "by": "claude-code sonnet",
+  "ms": 5345,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      30,
+      31,
+      32
+     ],
+     "qty": [
+      33
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      35
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      37
+     ],
+     "gross": [
+      38
+     ]
+    },
+    {
+     "name": [
+      39
+     ],
+     "qty": [
+      40
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      42
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      44
+     ],
+     "gross": [
+      45
+     ]
+    },
+    {
+     "name": [
+      46
+     ],
+     "qty": [
+      47
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      49
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      51,
+      52
+     ],
+     "gross": [
+      53,
+      54
+     ]
+    },
+    {
+     "name": [
+      55,
+      56
+     ],
+     "qty": [
+      57
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      59
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      61,
+      62
+     ],
+     "gross": [
+      63,
+      64
+     ]
+    }
+   ],
+   "totalPackages": [
+    66
+   ],
+   "totalNet": [
+    67,
+    68
+   ],
+   "totalGross": [
+    69,
+    70
+   ],
+   "totalAmount": [],
+   "container": [
+    72,
+    73,
+    74
+   ]
+  }
+ },
+ "1678be29cfb3e35cbd18e758": {
+  "task": "read",
+  "about": "h5-lading",
+  "by": "claude-code sonnet",
+  "ms": 4321,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [],
+   "totalPackages": [
+    48
+   ],
+   "totalNet": [],
+   "totalGross": [
+    50
+   ],
+   "totalAmount": [],
+   "container": [
+    54,
+    55,
+    56
+   ]
+  }
+ },
+ "617b0eb6d46b85c7697e1cca": {
+  "task": "read",
+  "about": "h6-order",
+  "by": "claude-code sonnet",
+  "ms": 4516,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      28,
+      29,
+      30
+     ],
+     "qty": [
+      31
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      33
+     ],
+     "price": [
+      35
+     ],
+     "pricePer": "package",
+     "amount": [
+      36
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      37,
+      38
+     ],
+     "qty": [
+      39
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      41
+     ],
+     "price": [
+      43
+     ],
+     "pricePer": "package",
+     "amount": [
+      44
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      45,
+      46
+     ],
+     "qty": [
+      47
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      49
+     ],
+     "price": [
+      51
+     ],
+     "pricePer": "package",
+     "amount": [
+      52
+     ],
+     "net": [],
+     "gross": []
+    }
+   ],
+   "totalPackages": [],
+   "totalNet": [],
+   "totalGross": [],
+   "totalAmount": [
+    55
+   ],
+   "container": []
+  }
+ },
+ "2f4b1f585eae5ed664479c5d": {
+  "task": "read",
+  "about": "h6-invoice",
+  "by": "claude-code sonnet",
+  "ms": 4573,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      31,
+      32,
+      33
+     ],
+     "qty": [
+      34
+     ],
+     "qtyIn": "kg",
+     "pack": [
+      36
+     ],
+     "price": [
+      38
+     ],
+     "pricePer": "kg",
+     "amount": [
+      40
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      41,
+      42,
+      43
+     ],
+     "qty": [
+      44
+     ],
+     "qtyIn": "kg",
+     "pack": [
+      46
+     ],
+     "price": [
+      48
+     ],
+     "pricePer": "kg",
+     "amount": [
+      50
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      51,
+      52
+     ],
+     "qty": [
+      53
+     ],
+     "qtyIn": "kg",
+     "pack": [
+      55
+     ],
+     "price": [
+      57
+     ],
+     "pricePer": "kg",
+     "amount": [
+      58
+     ],
+     "net": [],
+     "gross": []
+    }
+   ],
+   "totalPackages": [],
+   "totalNet": [],
+   "totalGross": [],
+   "totalAmount": [
+    61
+   ],
+   "container": []
+  }
+ },
+ "b43468673edb15d232f8dbad": {
+  "task": "read",
+  "about": "h6-packing",
+  "by": "claude-code sonnet",
+  "ms": 5055,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      29,
+      30,
+      31
+     ],
+     "qty": [
+      32
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      34
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      36
+     ],
+     "gross": [
+      37
+     ]
+    },
+    {
+     "name": [
+      38,
+      39
+     ],
+     "qty": [
+      40
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      42
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      44
+     ],
+     "gross": [
+      45
+     ]
+    },
+    {
+     "name": [
+      46,
+      47
+     ],
+     "qty": [
+      48
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      50
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      52
+     ],
+     "gross": [
+      53
+     ]
+    }
+   ],
+   "totalPackages": [
+    55
+   ],
+   "totalNet": [
+    56
+   ],
+   "totalGross": [
+    57
+   ],
+   "totalAmount": [],
+   "container": [
+    59,
+    60,
+    61
+   ]
+  }
+ },
+ "2d48675fb2f0b44cc081713c": {
+  "task": "read",
+  "about": "h6-lading",
+  "by": "claude-code sonnet",
+  "ms": 4544,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [],
+   "totalPackages": [
+    48
+   ],
+   "totalNet": [],
+   "totalGross": [
+    50
+   ],
+   "totalAmount": [],
+   "container": [
+    54,
+    55,
+    56
+   ]
+  }
+ },
+ "b463ff278906c49059f2152a": {
+  "task": "read",
+  "about": "h7-order",
+  "by": "claude-code sonnet",
+  "ms": 4610,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      28
+     ],
+     "qty": [
+      29
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      31
+     ],
+     "price": [
+      33
+     ],
+     "pricePer": "package",
+     "amount": [
+      34
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      35,
+      36
+     ],
+     "qty": [
+      37
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      39
+     ],
+     "price": [
+      41
+     ],
+     "pricePer": "package",
+     "amount": [
+      42
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      43,
+      44
+     ],
+     "qty": [
+      45
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      47
+     ],
+     "price": [
+      49
+     ],
+     "pricePer": "package",
+     "amount": [
+      50
+     ],
+     "net": [],
+     "gross": []
+    }
+   ],
+   "totalPackages": [],
+   "totalNet": [],
+   "totalGross": [],
+   "totalAmount": [
+    53
+   ],
+   "container": []
+  }
+ },
+ "2560384e3a5d1fa6649ec27e": {
+  "task": "read",
+  "about": "h7-invoice",
+  "by": "claude-code sonnet",
+  "ms": 4647,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      31,
+      32,
+      33
+     ],
+     "qty": [
+      34
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      36
+     ],
+     "price": [
+      38
+     ],
+     "pricePer": "package",
+     "amount": [
+      39
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      40,
+      41,
+      42
+     ],
+     "qty": [
+      43
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      45
+     ],
+     "price": [
+      47
+     ],
+     "pricePer": "package",
+     "amount": [
+      48
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      49,
+      50,
+      51
+     ],
+     "qty": [
+      52
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      54
+     ],
+     "price": [
+      56
+     ],
+     "pricePer": "package",
+     "amount": [
+      58
+     ],
+     "net": [],
+     "gross": []
+    }
+   ],
+   "totalPackages": [],
+   "totalNet": [],
+   "totalGross": [],
+   "totalAmount": [
+    61
+   ],
+   "container": []
+  }
+ },
+ "7b5f82151a62d2c22976a12b": {
+  "task": "read",
+  "about": "h7-packing",
+  "by": "claude-code sonnet",
+  "ms": 9984,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      28,
+      29
+     ],
+     "qty": [
+      31
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      30
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      32
+     ],
+     "gross": [
+      33
+     ]
+    },
+    {
+     "name": [
+      34,
+      35
+     ],
+     "qty": [
+      36
+     ],
+     "qtyIn": "packages",
+     "pack": [],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      38
+     ],
+     "gross": [
+      39
+     ]
+    },
+    {
+     "name": [
+      40,
+      41
+     ],
+     "qty": [
+      42
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      43
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      44
+     ],
+     "gross": [
+      45
+     ]
+    }
+   ],
+   "totalPackages": [
+    47
+   ],
+   "totalNet": [
+    48
+   ],
+   "totalGross": [
+    49
+   ],
+   "totalAmount": [],
+   "container": [
+    51,
+    52,
+    53
+   ]
+  }
+ },
+ "c307d1c842b4f2eab7e2af99": {
+  "task": "read",
+  "about": "h7-lading",
+  "by": "claude-code sonnet",
+  "ms": 3765,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [],
+   "totalPackages": [
+    48
+   ],
+   "totalNet": [],
+   "totalGross": [
+    50
+   ],
+   "totalAmount": [],
+   "container": [
+    54,
+    55,
+    56
+   ]
+  }
+ },
+ "f09fdce712316d8d4c6d81d0": {
+  "task": "match",
+  "about": "h1 names",
+  "by": "claude-code sonnet",
+  "ms": 11008,
+  "on": "2026-12-30",
+  "answer": {
+   "foods": [
+    {
+     "lines": [
+      {
+       "id": "order-1",
+       "sure": true,
+       "why": "Attieke, cassava couscous"
+      },
+      {
+       "id": "packing-1",
+       "sure": true,
+       "why": "Attieke, dried"
+      },
+      {
+       "id": "invoice-1",
+       "sure": false,
+       "why": "Cassava couscous could be another kind, like unfermented or non-Ivorian"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-2",
+       "sure": true,
+       "why": "Groundnut oil"
+      },
+      {
+       "id": "invoice-2",
+       "sure": true,
+       "why": "Peanut oil is groundnut oil"
+      },
+      {
+       "id": "packing-2",
+       "sure": true,
+       "why": "Groundnut oil"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-3",
+       "sure": true,
+       "why": "Honey beans, oloyin"
+      },
+      {
+       "id": "packing-3",
+       "sure": true,
+       "why": "Oloyin is honey beans"
+      },
+      {
+       "id": "invoice-3",
+       "sure": true,
+       "why": "Sweet brown beans is the usual name for oloyin"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "packing-4",
+       "sure": true,
+       "why": "Banga palm cream, palm fruit pulp"
+      },
+      {
+       "id": "invoice-4",
+       "sure": true,
+       "why": "Palm fruit concentrate is palm cream"
+      },
+      {
+       "id": "order-4",
+       "sure": false,
+       "why": "Tinned banga may be a seasoned soup base, not plain palm cream"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "06184fe760906211e0acd8ad": {
+  "task": "match",
+  "about": "h2 names",
+  "by": "claude-code sonnet",
+  "ms": 6064,
+  "on": "2026-12-30",
+  "answer": {
+   "foods": [
+    {
+     "lines": [
+      {
+       "id": "order-1",
+       "sure": true,
+       "why": "Millet flour"
+      },
+      {
+       "id": "invoice-1",
+       "sure": true,
+       "why": "Pearl millet is the usual millet; same flour"
+      },
+      {
+       "id": "packing-1",
+       "sure": true,
+       "why": "Millet flour"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-2",
+       "sure": true,
+       "why": "Dried okra"
+      },
+      {
+       "id": "invoice-2",
+       "sure": true,
+       "why": "Lady finger is another name for okra"
+      },
+      {
+       "id": "packing-2",
+       "sure": true,
+       "why": "Dry okra"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-3",
+       "sure": true,
+       "why": "Bitter leaf"
+      },
+      {
+       "id": "invoice-3",
+       "sure": true,
+       "why": "Vernonia is the botanical name for bitter leaf"
+      },
+      {
+       "id": "packing-3",
+       "sure": true,
+       "why": "Bitter leaf"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "3a7952693b7bd71646f7d6ef": {
+  "task": "match",
+  "about": "h3 names",
+  "by": "claude-code sonnet",
+  "ms": 7304,
+  "on": "2026-12-30",
+  "answer": {
+   "foods": [
+    {
+     "lines": [
+      {
+       "id": "order-1",
+       "sure": true,
+       "why": "Stockfish, air-dried cod"
+      },
+      {
+       "id": "invoice-1",
+       "sure": true,
+       "why": "Okporoko is the Nigerian name for stockfish"
+      },
+      {
+       "id": "packing-1",
+       "sure": true,
+       "why": "Stockfish"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-2",
+       "sure": true,
+       "why": "Smoked catfish"
+      },
+      {
+       "id": "invoice-2",
+       "sure": true,
+       "why": "Smoke-dried catfish is smoked catfish"
+      },
+      {
+       "id": "packing-2",
+       "sure": true,
+       "why": "Smoked catfish"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-3",
+       "sure": true,
+       "why": "Beniseed is the West African name for sesame"
+      },
+      {
+       "id": "packing-3",
+       "sure": true,
+       "why": "Sesame seeds"
+      },
+      {
+       "id": "invoice-3",
+       "sure": false,
+       "why": "Hulled sesame may differ from unhulled beniseed, which sells differently"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "084459a0b7e05fe3cc33d912": {
+  "task": "match",
+  "about": "h4 names",
+  "by": "claude-code sonnet",
+  "ms": 9100,
+  "on": "2026-12-30",
+  "answer": {
+   "foods": [
+    {
+     "lines": [
+      {
+       "id": "order-1",
+       "sure": true,
+       "why": "Attieke, fermented cassava couscous"
+      },
+      {
+       "id": "packing-1",
+       "sure": true,
+       "why": "Attieke, same food, shorter name"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-2",
+       "sure": true,
+       "why": "Plantain flour"
+      },
+      {
+       "id": "packing-2",
+       "sure": true,
+       "why": "Plantain flour"
+      },
+      {
+       "id": "invoice-2",
+       "sure": false,
+       "why": "Could be green banana flour, a different fruit from plantain"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-3",
+       "sure": true,
+       "why": "Dried cocoyam"
+      },
+      {
+       "id": "packing-3",
+       "sure": true,
+       "why": "Cocoyam chips are dried cocoyam slices"
+      },
+      {
+       "id": "invoice-3",
+       "sure": false,
+       "why": "Taro is Colocasia; cocoyam can also mean Xanthosoma (tannia)"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "invoice-1",
+       "sure": true,
+       "why": "Gari, fine cassava granules"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "5969398e423f558595d6a851": {
+  "task": "match",
+  "about": "h5 names",
+  "by": "claude-code sonnet",
+  "ms": 6705,
+  "on": "2026-12-30",
+  "answer": {
+   "foods": [
+    {
+     "lines": [
+      {
+       "id": "order-1",
+       "sure": true,
+       "why": "Moringa leaf powder"
+      },
+      {
+       "id": "invoice-1",
+       "sure": true,
+       "why": "French for moringa leaf powder"
+      },
+      {
+       "id": "packing-1",
+       "sure": false,
+       "why": "Moringa powder could be seed powder, not leaf"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-2",
+       "sure": true,
+       "why": "Dried tamarind"
+      },
+      {
+       "id": "invoice-2",
+       "sure": true,
+       "why": "Tamarin séché is dried tamarind"
+      },
+      {
+       "id": "packing-2",
+       "sure": true,
+       "why": "Tamarin is tamarind, name shortened"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-3",
+       "sure": true,
+       "why": "Black-eyed peas"
+      },
+      {
+       "id": "invoice-3",
+       "sure": true,
+       "why": "Niébé beans are black-eyed peas"
+      },
+      {
+       "id": "packing-3",
+       "sure": true,
+       "why": "Niébé is black-eyed peas"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-4",
+       "sure": true,
+       "why": "Broken rice"
+      },
+      {
+       "id": "invoice-4",
+       "sure": true,
+       "why": "Riz brisé is broken rice"
+      },
+      {
+       "id": "packing-4",
+       "sure": true,
+       "why": "Riz brisé is broken rice"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "7800f5360d25a5df4f02d070": {
+  "task": "match",
+  "about": "h6 names",
+  "by": "claude-code sonnet",
+  "ms": 7402,
+  "on": "2026-12-30",
+  "answer": {
+   "foods": [
+    {
+     "lines": [
+      {
+       "id": "order-1",
+       "sure": true,
+       "why": "Baobab leaf powder"
+      },
+      {
+       "id": "packing-1",
+       "sure": true,
+       "why": "Ground baobab leaf is baobab leaf powder"
+      },
+      {
+       "id": "invoice-1",
+       "sure": false,
+       "why": "Baobab fruit powder is a different plant part from leaf powder"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-2",
+       "sure": true,
+       "why": "Guinea corn is sorghum"
+      },
+      {
+       "id": "packing-2",
+       "sure": true,
+       "why": "Guinea corn is sorghum"
+      },
+      {
+       "id": "invoice-2",
+       "sure": true,
+       "why": "Sorghum grain is guinea corn"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-3",
+       "sure": true,
+       "why": "Bambara nuts are bambara groundnuts"
+      },
+      {
+       "id": "packing-3",
+       "sure": true,
+       "why": "Bambara groundnut"
+      },
+      {
+       "id": "invoice-3",
+       "sure": true,
+       "why": "Okpa is the Igbo name for bambara beans"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "8b30d6c2779858726b30c693": {
+  "task": "match",
+  "about": "h7 names",
+  "by": "claude-code sonnet",
+  "ms": 7108,
+  "on": "2026-12-30",
+  "answer": {
+   "foods": [
+    {
+     "lines": [
+      {
+       "id": "order-1",
+       "sure": true,
+       "why": "Lafun, Yoruba cassava flour"
+      },
+      {
+       "id": "packing-1",
+       "sure": true,
+       "why": "Lafun flour is lafun"
+      },
+      {
+       "id": "invoice-1",
+       "sure": false,
+       "why": "Could be cassava fufu flour or another fermented cassava flour, not lafun"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-2",
+       "sure": true,
+       "why": "Cameroon pepper"
+      },
+      {
+       "id": "packing-2",
+       "sure": true,
+       "why": "Cameroon pepper"
+      },
+      {
+       "id": "invoice-2",
+       "sure": false,
+       "why": "Could be another smoked ground chilli, not Cameroon pepper"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-3",
+       "sure": true,
+       "why": "Coconut candy"
+      },
+      {
+       "id": "packing-3",
+       "sure": true,
+       "why": "Coconut candy"
+      },
+      {
+       "id": "invoice-3",
+       "sure": false,
+       "why": "Could be plain sweetened chips, while coconut candy may be a cooked sugar sweet"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "7543c3482d5daa37032b94e2": {
+  "task": "read",
+  "about": "j1-lading",
+  "by": "claude-code sonnet",
+  "ms": 4678,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [],
+   "totalPackages": [
+    48
+   ],
+   "totalNet": [],
+   "totalGross": [
+    50
+   ],
+   "totalAmount": [],
+   "container": [
+    54,
+    55,
+    56
+   ]
+  }
+ },
+ "fe0cf3fe6be2c364851af6d9": {
+  "task": "read",
+  "about": "j2-invoice",
+  "by": "claude-code sonnet",
+  "ms": 4834,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      29,
+      30,
+      31
+     ],
+     "qty": [
+      32
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      34
+     ],
+     "price": [
+      36
+     ],
+     "pricePer": "package",
+     "amount": [
+      38
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      39,
+      40,
+      41
+     ],
+     "qty": [
+      42
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      44
+     ],
+     "price": [
+      46
+     ],
+     "pricePer": "package",
+     "amount": [
+      48
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      49,
+      50
+     ],
+     "qty": [
+      51
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      53
+     ],
+     "price": [
+      55
+     ],
+     "pricePer": "package",
+     "amount": [
+      57
+     ],
+     "net": [],
+     "gross": []
+    }
+   ],
+   "totalPackages": [],
+   "totalNet": [],
+   "totalGross": [],
+   "totalAmount": [
+    60
+   ],
+   "container": []
+  }
+ },
+ "78fd5127eee67742b507ad90": {
+  "task": "read",
+  "about": "j2-order",
+  "by": "claude-code sonnet",
+  "ms": 4851,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      28,
+      29
+     ],
+     "qty": [
+      30
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      32
+     ],
+     "price": [
+      34
+     ],
+     "pricePer": "package",
+     "amount": [
+      35
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      36,
+      37,
+      38
+     ],
+     "qty": [
+      39
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      41
+     ],
+     "price": [
+      43
+     ],
+     "pricePer": "package",
+     "amount": [
+      44
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      45,
+      46,
+      47
+     ],
+     "qty": [
+      48
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      50
+     ],
+     "price": [
+      52
+     ],
+     "pricePer": "package",
+     "amount": [
+      53
+     ],
+     "net": [],
+     "gross": []
+    }
+   ],
+   "totalPackages": [],
+   "totalNet": [],
+   "totalGross": [],
+   "totalAmount": [
+    56
+   ],
+   "container": []
+  }
+ },
+ "898125ba7c3f89769a4e3b2b": {
+  "task": "read",
+  "about": "j1-order",
+  "by": "claude-code sonnet",
+  "ms": 4957,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      28
+     ],
+     "qty": [
+      29
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      31
+     ],
+     "price": [
+      33
+     ],
+     "pricePer": "package",
+     "amount": [
+      34
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      35,
+      36,
+      37
+     ],
+     "qty": [
+      38
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      40
+     ],
+     "price": [
+      42
+     ],
+     "pricePer": "package",
+     "amount": [
+      43
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      44,
+      45,
+      46,
+      47
+     ],
+     "qty": [
+      48
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      50
+     ],
+     "price": [
+      52
+     ],
+     "pricePer": "package",
+     "amount": [
+      53
+     ],
+     "net": [],
+     "gross": []
+    }
+   ],
+   "totalPackages": [],
+   "totalNet": [],
+   "totalGross": [],
+   "totalAmount": [
+    56
+   ],
+   "container": []
+  }
+ },
+ "b8efe80afa9731ec3f5c7bad": {
+  "task": "read",
+  "about": "j1-invoice",
+  "by": "claude-code sonnet",
+  "ms": 4965,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      31,
+      32,
+      33,
+      34
+     ],
+     "qty": [
+      35
+     ],
+     "qtyIn": "kg",
+     "pack": [
+      37
+     ],
+     "price": [
+      39
+     ],
+     "pricePer": "kg",
+     "amount": [
+      41
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      42,
+      43
+     ],
+     "qty": [
+      44
+     ],
+     "qtyIn": "kg",
+     "pack": [
+      46
+     ],
+     "price": [
+      48
+     ],
+     "pricePer": "kg",
+     "amount": [
+      50
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      51,
+      52,
+      53
+     ],
+     "qty": [
+      54
+     ],
+     "qtyIn": "kg",
+     "pack": [
+      56
+     ],
+     "price": [
+      58
+     ],
+     "pricePer": "kg",
+     "amount": [
+      60
+     ],
+     "net": [],
+     "gross": []
+    }
+   ],
+   "totalPackages": [],
+   "totalNet": [],
+   "totalGross": [],
+   "totalAmount": [
+    63
+   ],
+   "container": []
+  }
+ },
+ "234c409231d81de79b6e340f": {
+  "task": "read",
+  "about": "j2-packing",
+  "by": "claude-code sonnet",
+  "ms": 5038,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      29,
+      30
+     ],
+     "qty": [
+      31
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      33
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      35
+     ],
+     "gross": [
+      36
+     ]
+    },
+    {
+     "name": [
+      37,
+      38,
+      39
+     ],
+     "qty": [
+      40
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      42
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      44
+     ],
+     "gross": [
+      45
+     ]
+    },
+    {
+     "name": [
+      46,
+      47
+     ],
+     "qty": [
+      48
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      50
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      51
+     ],
+     "gross": [
+      53
+     ]
+    }
+   ],
+   "totalPackages": [
+    55
+   ],
+   "totalNet": [
+    56
+   ],
+   "totalGross": [
+    57
+   ],
+   "totalAmount": [],
+   "container": [
+    59,
+    60,
+    61
+   ]
+  }
+ },
+ "01ce7df19ea815b358347876": {
+  "task": "read",
+  "about": "j2-lading",
+  "by": "claude-code sonnet",
+  "ms": 5096,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [],
+   "totalPackages": [
+    48
+   ],
+   "totalNet": [],
+   "totalGross": [
+    50
+   ],
+   "totalAmount": [],
+   "container": [
+    54,
+    55,
+    56
+   ]
+  }
+ },
+ "c51c57c78cfcdee0611ac9fd": {
+  "task": "read",
+  "about": "j1-packing",
+  "by": "claude-code sonnet",
+  "ms": 5699,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      29,
+      30
+     ],
+     "qty": [
+      31
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      33
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      35
+     ],
+     "gross": [
+      36
+     ]
+    },
+    {
+     "name": [
+      37,
+      38
+     ],
+     "qty": [
+      39
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      41
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      43
+     ],
+     "gross": [
+      44
+     ]
+    },
+    {
+     "name": [
+      45,
+      46
+     ],
+     "qty": [
+      47
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      49
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      51
+     ],
+     "gross": [
+      52
+     ]
+    }
+   ],
+   "totalPackages": [
+    54
+   ],
+   "totalNet": [
+    55
+   ],
+   "totalGross": [
+    56
+   ],
+   "totalAmount": [],
+   "container": [
+    58,
+    59,
+    60
+   ]
+  }
+ },
+ "a5251a3a3226eb539fad1666": {
+  "task": "read",
+  "about": "j3-lading",
+  "by": "claude-code sonnet",
+  "ms": 3873,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [],
+   "totalPackages": [
+    48
+   ],
+   "totalNet": [],
+   "totalGross": [
+    50
+   ],
+   "totalAmount": [],
+   "container": [
+    54,
+    55,
+    56
+   ]
+  }
+ },
+ "db8c3af2b86229847696b581": {
+  "task": "read",
+  "about": "j4-lading",
+  "by": "claude-code sonnet",
+  "ms": 3827,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [],
+   "totalPackages": [
+    48
+   ],
+   "totalNet": [],
+   "totalGross": [
+    50
+   ],
+   "totalAmount": [],
+   "container": [
+    54,
+    55,
+    56
+   ]
+  }
+ },
+ "bb7b958a2fce81f6fe607b5e": {
+  "task": "read",
+  "about": "j4-order",
+  "by": "claude-code sonnet",
+  "ms": 4699,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      28,
+      29
+     ],
+     "qty": [
+      30
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      32
+     ],
+     "price": [
+      34
+     ],
+     "pricePer": "package",
+     "amount": [
+      35
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      36,
+      37,
+      38
+     ],
+     "qty": [
+      39
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      41
+     ],
+     "price": [
+      43
+     ],
+     "pricePer": "package",
+     "amount": [
+      45
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      46,
+      47,
+      48
+     ],
+     "qty": [
+      49
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      51
+     ],
+     "price": [
+      53
+     ],
+     "pricePer": "package",
+     "amount": [
+      55
+     ],
+     "net": [],
+     "gross": []
+    }
+   ],
+   "totalPackages": [],
+   "totalNet": [],
+   "totalGross": [],
+   "totalAmount": [
+    58
+   ],
+   "container": []
+  }
+ },
+ "3614725549720d65fb99c71d": {
+  "task": "read",
+  "about": "j3-order",
+  "by": "claude-code sonnet",
+  "ms": 4983,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      28,
+      29
+     ],
+     "qty": [
+      30
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      32
+     ],
+     "price": [
+      34
+     ],
+     "pricePer": "package",
+     "amount": [
+      36
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      37,
+      38
+     ],
+     "qty": [
+      39
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      41
+     ],
+     "price": [
+      43
+     ],
+     "pricePer": "package",
+     "amount": [
+      44
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      45,
+      46
+     ],
+     "qty": [
+      47
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      49
+     ],
+     "price": [
+      51
+     ],
+     "pricePer": "package",
+     "amount": [
+      53
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      54,
+      55
+     ],
+     "qty": [
+      56
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      58
+     ],
+     "price": [
+      60
+     ],
+     "pricePer": "package",
+     "amount": [
+      61
+     ],
+     "net": [],
+     "gross": []
+    }
+   ],
+   "totalPackages": [],
+   "totalNet": [],
+   "totalGross": [],
+   "totalAmount": [
+    64
+   ],
+   "container": []
+  }
+ },
+ "892ac1c7bad1f7a86570fc64": {
+  "task": "read",
+  "about": "j4-invoice",
+  "by": "claude-code sonnet",
+  "ms": 4798,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      26,
+      27,
+      28
+     ],
+     "qty": [
+      29
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      31
+     ],
+     "price": [
+      33
+     ],
+     "pricePer": "package",
+     "amount": [
+      35,
+      36
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      37,
+      38,
+      39
+     ],
+     "qty": [
+      40
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      42
+     ],
+     "price": [
+      44
+     ],
+     "pricePer": "package",
+     "amount": [
+      46,
+      47
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      48,
+      49,
+      50
+     ],
+     "qty": [
+      51
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      53
+     ],
+     "price": [
+      55
+     ],
+     "pricePer": "package",
+     "amount": [
+      57,
+      58
+     ],
+     "net": [],
+     "gross": []
+    }
+   ],
+   "totalPackages": [],
+   "totalNet": [],
+   "totalGross": [],
+   "totalAmount": [
+    62,
+    63
+   ],
+   "container": []
+  }
+ },
+ "a39096867b8fd3797d673a7b": {
+  "task": "read",
+  "about": "j4-packing",
+  "by": "claude-code sonnet",
+  "ms": 4776,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      29,
+      30
+     ],
+     "qty": [
+      31
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      33
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      35
+     ],
+     "gross": [
+      36
+     ]
+    },
+    {
+     "name": [
+      37,
+      38,
+      39
+     ],
+     "qty": [
+      40
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      42
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      44
+     ],
+     "gross": [
+      45
+     ]
+    },
+    {
+     "name": [
+      46,
+      47
+     ],
+     "qty": [
+      48
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      50
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      52
+     ],
+     "gross": [
+      53
+     ]
+    }
+   ],
+   "totalPackages": [
+    55
+   ],
+   "totalNet": [
+    56
+   ],
+   "totalGross": [
+    57
+   ],
+   "totalAmount": [],
+   "container": [
+    59,
+    60,
+    61
+   ]
+  }
+ },
+ "831f0edc0cc2da693438ed16": {
+  "task": "read",
+  "about": "j3-invoice",
+  "by": "claude-code sonnet",
+  "ms": 5070,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      31,
+      32,
+      33,
+      34
+     ],
+     "qty": [
+      35
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      37
+     ],
+     "price": [
+      39
+     ],
+     "pricePer": "package",
+     "amount": [
+      41
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      42,
+      43,
+      44
+     ],
+     "qty": [
+      45
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      47
+     ],
+     "price": [
+      49
+     ],
+     "pricePer": "package",
+     "amount": [
+      51
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      52,
+      53,
+      54,
+      55
+     ],
+     "qty": [
+      56
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      58
+     ],
+     "price": [
+      60
+     ],
+     "pricePer": "package",
+     "amount": [
+      61
+     ],
+     "net": [],
+     "gross": []
+    },
+    {
+     "name": [
+      62,
+      63,
+      64
+     ],
+     "qty": [
+      65
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      67
+     ],
+     "price": [
+      69
+     ],
+     "pricePer": "package",
+     "amount": [
+      71
+     ],
+     "net": [],
+     "gross": []
+    }
+   ],
+   "totalPackages": [],
+   "totalNet": [],
+   "totalGross": [],
+   "totalAmount": [
+    74
+   ],
+   "container": []
+  }
+ },
+ "35ea4de8e66f54469a7475ca": {
+  "task": "read",
+  "about": "j3-packing",
+  "by": "claude-code sonnet",
+  "ms": 5543,
+  "on": "2026-12-30",
+  "answer": {
+   "lines": [
+    {
+     "name": [
+      29
+     ],
+     "qty": [
+      30
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      32
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      34
+     ],
+     "gross": [
+      35
+     ]
+    },
+    {
+     "name": [
+      36,
+      37
+     ],
+     "qty": [
+      38
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      40
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      42
+     ],
+     "gross": [
+      43
+     ]
+    },
+    {
+     "name": [
+      44
+     ],
+     "qty": [
+      45
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      47
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      49
+     ],
+     "gross": [
+      50
+     ]
+    },
+    {
+     "name": [
+      51,
+      52
+     ],
+     "qty": [
+      53
+     ],
+     "qtyIn": "packages",
+     "pack": [
+      55
+     ],
+     "price": [],
+     "pricePer": "package",
+     "amount": [],
+     "net": [
+      57
+     ],
+     "gross": [
+      58
+     ]
+    }
+   ],
+   "totalPackages": [
+    60
+   ],
+   "totalNet": [
+    61
+   ],
+   "totalGross": [
+    62
+   ],
+   "totalAmount": [],
+   "container": [
+    64,
+    65,
+    66
+   ]
+  }
+ },
+ "583497d1418f7ccfd38d88fa": {
+  "task": "match",
+  "about": "j1 names",
+  "by": "claude-code sonnet",
+  "ms": 6493,
+  "on": "2026-12-30",
+  "answer": {
+   "foods": [
+    {
+     "lines": [
+      {
+       "id": "order-1",
+       "sure": true,
+       "why": "Dawadawa is fermented African locust bean"
+      },
+      {
+       "id": "invoice-1",
+       "sure": true,
+       "why": "Fermented African locust bean is dawadawa"
+      },
+      {
+       "id": "packing-1",
+       "sure": true,
+       "why": "Dawadawa sold as balls, same fermented locust bean"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-2",
+       "sure": true,
+       "why": "Tiger nuts"
+      },
+      {
+       "id": "invoice-2",
+       "sure": true,
+       "why": "Chufa is another name for tiger nuts"
+      },
+      {
+       "id": "packing-2",
+       "sure": true,
+       "why": "Tiger nuts"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-3",
+       "sure": true,
+       "why": "Shea butter"
+      },
+      {
+       "id": "invoice-3",
+       "sure": true,
+       "why": "Beurre de karité is French for shea butter"
+      },
+      {
+       "id": "packing-3",
+       "sure": true,
+       "why": "Shea butter"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "b930d4a02be4156f295c63ba": {
+  "task": "match",
+  "about": "j2 names",
+  "by": "claude-code sonnet",
+  "ms": 7244,
+  "on": "2026-12-30",
+  "answer": {
+   "foods": [
+    {
+     "lines": [
+      {
+       "id": "order-1",
+       "sure": true,
+       "why": "Cocoa powder"
+      },
+      {
+       "id": "invoice-1",
+       "sure": true,
+       "why": "Natural cocoa powder, same food with the type stated"
+      },
+      {
+       "id": "packing-1",
+       "sure": true,
+       "why": "Cocoa powder"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-2",
+       "sure": true,
+       "why": "Palm kernel oil"
+      },
+      {
+       "id": "packing-2",
+       "sure": true,
+       "why": "Palm kernel oil"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "invoice-2",
+       "sure": true,
+       "why": "Red palm oil, from the fruit pulp, not the kernel"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-3",
+       "sure": true,
+       "why": "Cashew nuts"
+      },
+      {
+       "id": "packing-3",
+       "sure": true,
+       "why": "Cashew nuts"
+      },
+      {
+       "id": "invoice-3",
+       "sure": false,
+       "why": "Kernels are shelled; cashew nuts could be raw in-shell nuts"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "7ff1635b065007ba381043f5": {
+  "task": "match",
+  "about": "j4 names",
+  "by": "claude-code sonnet",
+  "ms": 9129,
+  "on": "2026-12-30",
+  "answer": {
+   "foods": [
+    {
+     "lines": [
+      {
+       "id": "order-1",
+       "sure": true,
+       "why": "Ogi, fermented maize pap, dried"
+      },
+      {
+       "id": "packing-1",
+       "sure": true,
+       "why": "Ogi powder is dried ogi"
+      },
+      {
+       "id": "invoice-1",
+       "sure": false,
+       "why": "Could be ogi, or fermented maize flour for kenkey or banku"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-2",
+       "sure": true,
+       "why": "Bonnet pepper, dried, is Scotch bonnet"
+      },
+      {
+       "id": "packing-2",
+       "sure": true,
+       "why": "Bonnet pepper, dry, is the same Scotch bonnet"
+      },
+      {
+       "id": "invoice-2",
+       "sure": false,
+       "why": "Piment antillais may be Scotch bonnet, or habanero"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-3",
+       "sure": true,
+       "why": "Ugu is fluted pumpkin leaf, dried"
+      },
+      {
+       "id": "invoice-3",
+       "sure": true,
+       "why": "Fluted pumpkin leaves are ugu"
+      },
+      {
+       "id": "packing-3",
+       "sure": true,
+       "why": "Ugu, dry, is dried fluted pumpkin leaf"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "b775ed049a02aa5694e5c822": {
+  "task": "match",
+  "about": "j3 names",
+  "by": "claude-code sonnet",
+  "ms": 9547,
+  "on": "2026-12-30",
+  "answer": {
+   "foods": [
+    {
+     "lines": [
+      {
+       "id": "order-1",
+       "sure": true,
+       "why": "Kokonte flour, dried cassava"
+      },
+      {
+       "id": "invoice-1",
+       "sure": true,
+       "why": "Lapewa is the Ghanaian name for dried cassava, kokonte"
+      },
+      {
+       "id": "packing-1",
+       "sure": true,
+       "why": "Kokonte, dried cassava"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-2",
+       "sure": true,
+       "why": "Smoked shrimp"
+      },
+      {
+       "id": "invoice-2",
+       "sure": true,
+       "why": "Dried smoked shrimp"
+      },
+      {
+       "id": "packing-2",
+       "sure": true,
+       "why": "Smoked shrimp"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-3",
+       "sure": true,
+       "why": "Groundnuts are peanuts"
+      },
+      {
+       "id": "invoice-3",
+       "sure": true,
+       "why": "Peanuts, shelled"
+      },
+      {
+       "id": "packing-3",
+       "sure": true,
+       "why": "Groundnuts, peanuts"
+      }
+     ]
+    },
+    {
+     "lines": [
+      {
+       "id": "order-4",
+       "sure": true,
+       "why": "Ehuru is calabash nutmeg, ground"
+      },
+      {
+       "id": "invoice-4",
+       "sure": true,
+       "why": "Calabash nutmeg, ground"
+      },
+      {
+       "id": "packing-4",
+       "sure": true,
+       "why": "Ehuru powder, ground calabash nutmeg"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,82 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-table: #ecf4ea;
+  --color-pine: #17352d;
+  --color-soft: #4a6058;
+  --color-rule: #cbd8cd;
+  --color-ochre: #d8b072;
+  --color-red: #b0170f; /* only ever means: these disagree */
+  --font-sans: var(--font-archivo), sans-serif;
+  --font-stencil: var(--font-big-shoulders), sans-serif;
+}
+
+:root { --ease: cubic-bezier(0.22, 1, 0.36, 1); accent-color: #17352d; }
+html { background: var(--color-table); color: var(--color-pine); scrollbar-color: #8ba397 transparent; }
+body { font-family: var(--font-sans); font-variant-numeric: tabular-nums; line-height: 1.5; }
+h1, h2, h3 { text-wrap: balance; }
+::selection { background: var(--color-ochre); color: var(--color-pine); }
+:focus-visible { outline: 3px solid var(--color-pine); outline-offset: 2px; border-radius: 4px; }
+.on-pine :focus-visible { outline-color: var(--color-ochre); }
+a { text-underline-offset: 3px; }
+button, summary, select { cursor: pointer; }
+button:disabled { cursor: default; opacity: 0.55; }
+
+.wrap { width: min(100% - 2rem, 84rem); margin-inline: auto; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 2.75rem; padding: 0.4rem 1.1rem; border-radius: 8px; font-weight: 600; background: #dce8dc; transition: background-color 0.15s; }
+.btn:hover:not(:disabled) { background: #cddccf; }
+.btn-main { background: var(--color-pine); color: #fff; }
+.btn-main:hover:not(:disabled) { background: #24503f; }
+.link { min-height: 2.75rem; font-weight: 600; text-decoration: underline; text-decoration-thickness: 1px; }
+.field { min-height: 2.75rem; width: 100%; border: 1px solid #7d948a; border-radius: 8px; background: #fff; padding: 0.4rem 0.7rem; caret-color: var(--color-red); }
+
+/* The light table. Each paper is one element that never leaves the page: apart, in a stack, or cut to one strip.
+   --cx and --cy say where on the paper its number is, so the number lands on --line. */
+.stage {
+  --p: 122cqw; --h: calc(var(--p) * 0.88); --label: 12rem; --strip: 5.25rem; --gap: 0.9rem; --top: 0rem; --s: 0.2; --line: calc(var(--label) + (100cqw - var(--label)) * 0.6);
+  --slot: calc(var(--strip) + var(--gap) + var(--top)); position: relative; overflow: clip; overflow-clip-margin: 6px; height: calc(var(--slot) * 4 - var(--gap));
+}
+.stage-box { container-type: inline-size; }
+.sheet { position: absolute; left: 0; top: 0; width: var(--p); height: var(--h); transform-origin: 0 0; pointer-events: none; transition: transform 0.7s var(--ease), clip-path 0.7s var(--ease), opacity 0.35s; }
+.sheet > .face { position: absolute; inset: 0; transition: clip-path 0.7s var(--ease); clip-path: inset(0); background: var(--stock); }
+.sheet img { width: 100%; height: 100%; display: block; }
+[data-phase='apart'] .sheet { transform: translate(calc(var(--i) * 25.2cqw), 2rem) scale(var(--s)); }
+[data-phase='stack'] .sheet { transform: translate(calc(36cqw + var(--i) * 0.7cqw), calc(1rem + var(--i) * 0.5rem)) scale(calc(var(--s) * 1.25)); transition-duration: 0.45s; }
+[data-phase='lined'] .sheet {
+  --tx: calc(var(--line) - var(--cx) * var(--p));
+  transform: translate(var(--tx), calc(var(--i) * var(--slot) + var(--top) + var(--strip) / 2 - var(--cy) * var(--h)));
+}
+[data-phase='lined'] .face {
+  clip-path: inset(calc(var(--cy) * var(--h) - var(--strip) / 2) max(0px, var(--tx) + var(--p) - 100cqw) calc(var(--h) - var(--cy) * var(--h) - var(--strip) / 2) max(0px, var(--label) - var(--tx)));
+}
+[data-phase='lined'] .sheet[data-use='idle'] { opacity: 0.32; }
+[data-phase='lined'] .sheet[data-use='gone'] { opacity: 0; }
+.stage .label, .stage .hole, .wire { position: absolute; opacity: 0; transition: opacity 0.3s; }
+[data-phase='lined'] .label, [data-phase='lined'] .hole { opacity: 1; transition-delay: 0.25s; }
+.label { left: 0; top: calc(var(--i) * var(--slot)); width: calc(var(--label) - 0.9rem); height: var(--strip); display: flex; flex-direction: column; justify-content: center; line-height: 1.25; }
+.hole { left: var(--label); right: 0; top: calc(var(--i) * var(--slot) + var(--top)); height: var(--strip); display: flex; align-items: center; padding-left: 1.25rem; border: 1.5px dashed #9db1a5; border-radius: 4px; font-weight: 600; }
+.wire { left: calc(var(--line) - 1.5px); width: 3px; top: calc(var(--from) * var(--slot) + var(--top)); height: calc((var(--to) - var(--from)) * var(--slot) + var(--strip)); background: #8fa89b; transform-origin: top; transform: scaleY(0); transition: transform 0.35s var(--ease), background-color 0.2s; }
+[data-phase='lined'] .wire { opacity: 1; transform: scaleY(1); transition-delay: 0.45s; }
+.wire[data-bad='true'] { background: var(--color-red); }
+
+.num { position: absolute; border-radius: 4px; pointer-events: auto; transition: background-color 0.15s, box-shadow 0.15s; }
+.num::after { content: ''; position: absolute; inset: -0.7rem -0.35rem; }
+.num:hover { background: rgb(216 176 114 / 0.4); }
+.num[data-mark] { box-shadow: 0 0 0 3px #5c7a6c; }
+[data-phase='lined'] .num[data-mark='bad'] { box-shadow: 0 0 0 3px var(--color-red); transition-delay: 0.45s; }
+[data-phase='apart'] .num, [data-phase='stack'] .num { box-shadow: none; pointer-events: none; }
+.typed { position: absolute; display: flex; align-items: center; white-space: nowrap; line-height: 1; }
+.patch { background: #fff; color: #153fa8; font-weight: 700; border-radius: 2px; justify-content: flex-end; }
+
+.paper-open { --p: max(100cqw, 46rem); --h: calc(var(--p) * 0.88); position: relative; width: var(--p); height: var(--h); background: var(--stock); }
+.paper-open .num { box-shadow: inset 0 -2px 0 #8fa89b; }
+.paper-open .num:focus-visible { outline-offset: 0; }
+
+@media (max-width: 47.99rem) {
+  .stage { --p: 215cqw; --label: 0rem; --strip: 3.9rem; --top: 1.7rem; --gap: 0.7rem; --s: 0.225; --line: 58cqw; }
+  .label { width: 100%; height: var(--top); flex-direction: row; align-items: center; justify-content: space-between; gap: 0.75rem; }
+  [data-phase='apart'] .sheet { transform: translate(calc(mod(var(--i), 2) * 51.5cqw), calc(round(down, var(--i) / 2) * 11.6rem)) scale(var(--s)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0.01ms !important; transition-delay: 0s !important; animation: none !important; scroll-behavior: auto !important; }
+}
